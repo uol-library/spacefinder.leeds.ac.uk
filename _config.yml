@@ -38,6 +38,8 @@ sass:
   style: compressed
 plugins:
   - jekyll-feed
+# Files that aren't part of the site. _config_dev.yml has its own copy of
+# this list, without the datasets below, so keep the two in step.
 exclude:
   - README.md
   - TODO.md
@@ -52,3 +54,13 @@ exclude:
   - vendor
   - package.json
   - package-lock.json
+  # Datasets that aren't ready for the live site. The theme leaves a dataset
+  # out of the app when its folder isn't in the build, so they're only shown
+  # on the development server (see _config_dev.yml). Remove a line here to
+  # release that dataset. Data that only the scripts in _scripts use goes
+  # here too.
+  - assets/data/art
+  - assets/data/buildings
+  - assets/data/campusmap
+  - assets/data/osm
+  - assets/data/sustainability
