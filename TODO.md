@@ -6,9 +6,19 @@ and for the theme, [uol-library/spacefinder](https://github.com/uol-library/spac
 
 This site's `develop` builds with the theme's `develop` as its theme
 (`_config_dev.yml`); `main` uses the theme's `main` (`_config.yml`). The
-data, its scripts and the daily jobs live here. The built site goes in the
-`build` (from `main`) and `build-dev` (from `develop`) branches, for the
-Apache servers to pull: see [DEPLOYMENT.md](DEPLOYMENT.md).
+data, its scripts and the daily jobs live here.
+
+**Deploying:** the site is built on this machine and copied to the Apache
+servers by hand. The servers can only be reached through the MFA gateway,
+and need `su` to write to the DocumentRoot, so nothing deploys
+automatically. `npm run package -- develop` (or `main`) builds the
+`build-dev` (or `build`) branch from the committed files and writes it to
+`_builds/spacefinder-build-dev-latest.tar.gz` (or `spacefinder-build-latest.tar.gz`),
+with the files at the top level. The pre-push hook does the same whenever
+`develop` or `main` is pushed. Then `scp` the tarball to the server, log in,
+and deploy it with the script there. [DEPLOYMENT.md](DEPLOYMENT.md) describes
+other approaches (the servers pulling, or an Azure DevOps pipeline), for if
+the permissions or the access change.
 
 ## Release: Tuesday 1 December 2026
 
@@ -39,9 +49,10 @@ theme and breaks.
    Moving the live site to Apache also needs the DNS for
    `spacefinder.leeds.ac.uk` pointing at the server, and the custom domain
    removing from the Pages settings.
-5. **Servers:** set up the production server to pull `build` and the
-   development server to pull `build-dev` (the development server is
-   currently unreachable). See "Method A" in DEPLOYMENT.md.
+5. **Deploy to the Apache servers:** `npm run package -- main`, `scp`
+   `_builds/spacefinder-build-latest.tar.gz` to the production server and
+   deploy it with the script there. The same for `develop` and the
+   development server, which is currently unreachable.
 6. **Tell people embedding the site** to use `https://spacefinder.leeds.ac.uk/?embed`
    (or any page's URL with `?embed` added) in their iframes, with
    `allow="fullscreen geolocation"`. The embedding page needs its own
@@ -55,11 +66,14 @@ working.
 
 - **Before the move:**
   - Run `npm run hooks` in this clone, so pushing `main` or `develop`
-    builds and pushes `build` or `build-dev` (`_scripts/build-branch.sh`).
-    After pushing a theme change, rebuild by hand:
-    `npm run build:branch -- --push --force develop` (or `main`).
-  - Delete `.github/workflows/build.yml` (on both branches) once the hook is
-    in use, so the two don't both push the build branches.
+    builds and packages it (`_scripts/build-branch.sh`), and a broken
+    build stops the push. After pushing a theme change, rebuild by hand:
+    `npm run package -- --force develop` (or `main`).
+  - The build branches stay in this clone. Pushing them to Azure DevOps
+    needs force push, which Contributors don't usually have: test it on a
+    branch you've created, and if it works, turn it on with
+    `git config spacefinder.pushBuildBranches true`.
+  - Delete `.github/workflows/build.yml` (on both branches).
   - The daily data jobs (`cronUpdates.yml`, `getOpeningHoursLibCal.yml`,
     `updateOpeningHoursLibCal.yml`) will stop. Run them locally instead
     (`npm run crontab`, `npm run getHours` with `CLIENT_SECRET` set to the
@@ -70,9 +84,9 @@ working.
   - Point `origin` at the Azure DevOps repository
     (`git remote set-url origin ...`) and update `repository` in
     `package.json`.
-  - Give the servers read access to the new repository (a service account's
-    SSH key or a Code (Read) PAT, as there are no deploy keys in Azure
-    DevOps), and change the URL in their checkouts. Note when a PAT expires.
+  - Check whether `main` has branch policies: if so, pushing `main`
+    directly will be refused, so merge with a pull request and then run
+    `npm run package -- main` by hand.
   - Archive the GitHub repository and turn off its Pages site, once the
     Apache servers are serving the live site. To keep GitHub Pages as an
     option, push `main` to a GitHub repository that has Pages turned on.

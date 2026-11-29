@@ -1,22 +1,28 @@
 #!/bin/bash
 #
 # Builds the site from a commit on main or develop and stores the result as
-# the only commit on its build branch, which the web servers pull:
+# the only commit on its build branch, and optionally packages it as a
+# tarball to copy to the web server:
 #
 #   main    -> build      (_config.yml)
 #   develop -> build-dev  (_config.yml,_config_dev.yml)
 #
-# The pre-push hook (_scripts/hooks/pre-push) runs this whenever main or
-# develop is pushed. Run it by hand to rebuild without pushing the source,
-# e.g. after pushing a change to the theme:
+# The pre-push hook (_scripts/hooks/pre-push) runs this with --package
+# whenever main or develop is pushed. Run it by hand to build or package
+# without pushing the source, e.g. after pushing a change to the theme:
 #
-#   _scripts/build-branch.sh develop                 build develop's latest commit
-#   _scripts/build-branch.sh --push develop          ...and push build-dev to origin
-#   _scripts/build-branch.sh --push --force develop  rebuild even if build-dev is up to date
-#   _scripts/build-branch.sh main 1a2b3c4            build a particular commit
+#   npm run package -- develop             build develop's latest commit and package it
+#   npm run package -- --force develop     rebuild even if build-dev is up to date
+#   _scripts/build-branch.sh develop       just build
+#   _scripts/build-branch.sh main 1a2b3c4  build a particular commit
 #
 # Options:
-#   --push[=<remote>]  push the build branch afterwards (default remote: origin)
+#   --package          write the build to _builds/spacefinder-<build branch>-<date>-<commit>.tar.gz,
+#                      with spacefinder-<build branch>-latest.tar.gz linking to the newest
+#                      (the last five of each are kept). The files are at the top level
+#                      of the tarball, ready to unpack into the DocumentRoot.
+#   --push[=<remote>]  push the build branch afterwards (default remote: origin).
+#                      This force-pushes, as each build replaces the branch.
 #   --force            build even if the build branch was already built from this
 #                      commit (needed after a theme change, which this repository
 #                      can't see)
@@ -26,9 +32,8 @@
 # included. The working copy and the current branch aren't touched.
 #
 # Each build branch commit has no parent, so the branch only ever holds the
-# newest build (the servers reset to it; see DEPLOYMENT.md). If a build is
-# identical to the one already on the branch, no new commit is made, so the
-# servers have nothing to deploy.
+# newest build. If a build is identical to the one already on the branch, no
+# new commit is made (with --package, the existing build is packaged again).
 #
 # Needs Ruby and Bundler with this repository's gems installed (bundle
 # install), and access to github.com, from which jekyll-remote-theme
@@ -38,12 +43,14 @@ set -euo pipefail
 
 push=""
 force=""
+package=""
 args=()
 for arg in "$@"; do
     case "$arg" in
         --push)    push=origin ;;
         --push=*)  push=${arg#--push=} ;;
         --force)   force=1 ;;
+        --package) package=1 ;;
         -h|--help) sed -n '2,/^$/s/^# \{0,1\}//p' "$0"; exit 0 ;;
         -*)        echo "Unknown option $arg" >&2; exit 2 ;;
         *)         args+=("$arg") ;;
@@ -55,7 +62,7 @@ rev=${args[1]:-$branch}
 case "$branch" in
     main)    target=build;     configs=(_config.yml) ;;
     develop) target=build-dev; configs=(_config.yml _config_dev.yml) ;;
-    *)       echo "Usage: $0 [--push[=<remote>]] [--force] main|develop [<commit>]" >&2; exit 2 ;;
+    *)       echo "Usage: $0 [--package] [--push[=<remote>]] [--force] main|develop [<commit>]" >&2; exit 2 ;;
 esac
 
 top=$(git rev-parse --show-toplevel)
@@ -86,11 +93,30 @@ push_target() {
     git push --quiet --no-verify --force "$push" "refs/heads/$target:refs/heads/$target"
 }
 
+package_target() {
+    [ -n "$package" ] || return 0
+    local dir="$top/_builds"
+    local name
+    name="spacefinder-$target-$(date +%Y%m%d-%H%M)-$short.tar.gz"
+    mkdir -p "$dir"
+    git archive --format=tar.gz -o "$dir/$name" "refs/heads/$target"
+    ln -sfn "$name" "$dir/spacefinder-$target-latest.tar.gz"
+    # keep the newest five
+    ls -1t "$dir"/spacefinder-"$target"-2*.tar.gz | tail -n +6 | xargs -r rm --
+    echo "build-branch: packaged as _builds/$name ($(du -h "$dir/$name" | cut -f1))"
+}
+
+# Pushes and packages the build branch as asked, and stops
+finish() {
+    push_target
+    package_target
+    exit 0
+}
+
 # Already built from this commit?
 if [ -n "$old" ] && [ -z "$force" ] && [ "$(git log -1 --format=%s "$old")" = "Build $sha" ]; then
     echo "build-branch: $target is already built from $branch $short"
-    push_target
-    exit 0
+    finish
 fi
 
 tmp=$(mktemp -d "${TMPDIR:-/tmp}/spacefinder-build.XXXXXX")
@@ -128,8 +154,7 @@ unset GIT_INDEX_FILE
 
 if [ -n "$old" ] && [ -z "$force" ] && [ "$tree" = "$(git rev-parse "$old^{tree}")" ]; then
     echo "build-branch: the site hasn't changed since the last build, so $target was left as it is"
-    push_target
-    exit 0
+    finish
 fi
 
 commit=$(git commit-tree "$tree" -m "Build $sha" \
@@ -137,4 +162,4 @@ commit=$(git commit-tree "$tree" -m "Build $sha" \
 git update-ref -m "build-branch: $branch $short" "refs/heads/$target" "$commit" ${old:+"$old"}
 echo "build-branch: $target is now $(git rev-parse --short "$commit") (Build $short)"
 
-push_target
+finish
