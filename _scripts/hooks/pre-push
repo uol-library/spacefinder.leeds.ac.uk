@@ -1,0 +1,47 @@
+#!/bin/bash
+#
+# Git pre-push hook: when main or develop is pushed, builds the commit being
+# pushed and pushes it to the build or build-dev branch for the servers to
+# pull (see _scripts/build-branch.sh). If the build fails, the push is
+# stopped, so the source never gets ahead of a working build.
+#
+# Install it once per clone with `npm run hooks` (which runs
+# `git config core.hooksPath _scripts/hooks`).
+#
+# To push without building:   SKIP_BUILD=1 git push
+#                    or:       git push --no-verify
+#
+# The build branch is pushed before the source. If the source push is then
+# rejected (someone else pushed first), pull, and push again: the build is
+# redone from the new commit.
+
+set -euo pipefail
+
+remote=$1
+zero=0000000000000000000000000000000000000000
+
+if [ -n "${SKIP_BUILD:-}" ]; then
+    echo "pre-push: SKIP_BUILD is set, so the build branches weren't updated" >&2
+    exit 0
+fi
+
+top=$(git rev-parse --show-toplevel)
+
+# Git passes one line per ref being pushed: <local ref> <local sha> <remote ref> <remote sha>
+while read -r local_ref local_sha remote_ref remote_sha; do
+    case "$remote_ref" in
+        refs/heads/main)    branch=main ;;
+        refs/heads/develop) branch=develop ;;
+        *) continue ;;
+    esac
+    # Deleting the branch on the remote: nothing to build
+    [ "$local_sha" = "$zero" ] && continue
+
+    if ! "$top/_scripts/build-branch.sh" --push="$remote" "$branch" "$local_sha" < /dev/null; then
+        echo "pre-push: the $branch build failed, so nothing was pushed." >&2
+        echo "pre-push: fix it, or push anyway with SKIP_BUILD=1 git push" >&2
+        exit 1
+    fi
+done
+
+exit 0

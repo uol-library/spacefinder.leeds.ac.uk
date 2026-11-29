@@ -41,6 +41,7 @@ plugins:
 exclude:
   - README.md
   - TODO.md
+  - DEPLOYMENT.md
   - LICENSE
   - Gemfile
   - Gemfile.lock

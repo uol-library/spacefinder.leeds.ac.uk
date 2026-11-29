@@ -19,7 +19,9 @@
     "build": "bundle exec jekyll build",
     "serve": "bundle exec jekyll serve --config _config.yml",
     "dev:build": "bundle exec jekyll build --config _config.yml,_config_dev.yml",
-    "dev:serve": "bundle exec jekyll serve --config _config.yml,_config_dev.yml"
+    "dev:serve": "bundle exec jekyll serve --config _config.yml,_config_dev.yml",
+    "build:branch": "_scripts/build-branch.sh",
+    "hooks": "git config core.hooksPath _scripts/hooks"
   },
   "repository": {
     "type": "git",
