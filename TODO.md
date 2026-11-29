@@ -1,28 +1,99 @@
 # TODO
 
-Where things were left on 2 November 2026 (`develop` branch), for this site
+Where things were left on 29 November 2026 (`develop` branch), for this site
 and for the theme, [uol-library/spacefinder](https://github.com/uol-library/spacefinder)
 (`../spacefinder`).
 
 This site's `develop` builds with the theme's `develop` as its theme
-(`_config_dev.yml`). The data, its scripts and the daily jobs live here.
-Done: the scripts use the JSON-LD in `assets/data/*/data`, `_config_dev.yml`
-holds only the overrides, and `.github/workflows/build.yml` builds the site
-and pushes it to the `build` (from `main`) or `build-dev` (from `develop`)
-branch for the Apache servers to copy.
+(`_config_dev.yml`); `main` uses the theme's `main` (`_config.yml`). The
+data, its scripts and the daily jobs live here. The built site goes in the
+`build` (from `main`) and `build-dev` (from `develop`) branches, for the
+Apache servers to pull: see [DEPLOYMENT.md](DEPLOYMENT.md).
+
+## Release: Tuesday 1 December 2026
+
+The first release of the new version, with just the study spaces. The art
+trail and the campus map stay on the development server: `_config.yml`
+excludes their folders, and the theme leaves out a dataset whose folder
+isn't in the build. Both versions are served from the same site: the iframe
+version is the same URLs with `?embed` added (no top bar or footer).
+
+Order matters: this site's `main` builds with the theme's `main`, so the
+theme has to be released first, or the live site is built with the old
+theme and breaks.
+
+1. **Theme:** in `../spacefinder`, on `develop`, run `npm run test:routing`
+   (116 tests), then merge `develop` into `main` and push. This includes
+   Leaflet 2.0 alpha.
+2. **Check the production build** of this site with the released theme:
+   `npm run build`, then check `_site/assets/data` contains only `spaces`,
+   and try the site, a direct link (`/spaces/1915`), an old link
+   (`/#/space/1915`) and `?embed`.
+3. **Merge** this repo's `develop` into `main` and push. While the repository
+   is on GitHub, `.github/workflows/build.yml` comes with the merge and
+   builds the `build` branch on each push to `main`.
+4. **Hosting:** `spacefinder.leeds.ac.uk` is currently served by GitHub
+   Pages from the root of `main` (custom domain, `CNAME`). Pages will build
+   the new version from `main` too (history routing works there through
+   `404.html`), so the live site changes as soon as `main` is pushed.
+   Moving the live site to Apache also needs the DNS for
+   `spacefinder.leeds.ac.uk` pointing at the server, and the custom domain
+   removing from the Pages settings.
+5. **Servers:** set up the production server to pull `build` and the
+   development server to pull `build-dev` (the development server is
+   currently unreachable). See "Method A" in DEPLOYMENT.md.
+6. **Tell people embedding the site** to use `https://spacefinder.leeds.ac.uk/?embed`
+   (or any page's URL with `?embed` added) in their iframes, with
+   `allow="fullscreen geolocation"`. The embedding page needs its own
+   accessibility and privacy statements, as the footer is hidden.
+
+## Moving to Azure DevOps
+
+No pipelines there, so everything that GitHub Actions does now has to run
+on this machine. The theme stays public on GitHub, so `remote_theme` keeps
+working.
+
+- **Before the move:**
+  - Run `npm run hooks` in this clone, so pushing `main` or `develop`
+    builds and pushes `build` or `build-dev` (`_scripts/build-branch.sh`).
+    After pushing a theme change, rebuild by hand:
+    `npm run build:branch -- --push --force develop` (or `main`).
+  - Delete `.github/workflows/build.yml` (on both branches) once the hook is
+    in use, so the two don't both push the build branches.
+  - The daily data jobs (`cronUpdates.yml`, `getOpeningHoursLibCal.yml`,
+    `updateOpeningHoursLibCal.yml`) will stop. Run them locally instead
+    (`npm run crontab`, `npm run getHours` with `CLIENT_SECRET` set to the
+    LibCal secret, `npm run updateHours`, then `npm run concat`), by hand or
+    from a cron job on this machine, and commit and push the results. Then
+    delete those workflows too.
+- **After the move:**
+  - Point `origin` at the Azure DevOps repository
+    (`git remote set-url origin ...`) and update `repository` in
+    `package.json`.
+  - Give the servers read access to the new repository (a service account's
+    SSH key or a Code (Read) PAT, as there are no deploy keys in Azure
+    DevOps), and change the URL in their checkouts. Note when a PAT expires.
+  - Archive the GitHub repository and turn off its Pages site, once the
+    Apache servers are serving the live site. To keep GitHub Pages as an
+    option, push `main` to a GitHub repository that has Pages turned on.
 
 ## This site
 
-- **Deployment:** set up the servers to pull the build branches and copy
-  them to the DocumentRoot.
+- **IT clusters survey:** check each cluster in person with the
+  [IT Cluster Survey](https://claude.ai/artifact/2Mz9F7Td7Uc6WaEFtmBEpg)
+  page, then update the space files from the findings. Waiting on IT to
+  fix the Cohen B, Psychology 1.45 and Laidlaw links on their clusters page,
+  and to say whether Chemistry 1.44/1.44a, Textiles G.33, Tim de Dombal and
+  Worsley 8.038/8.039 are bookable (they're in the timetable but marked as
+  not bookable).
 - **Data fixes:** wrong campus map entries are matched to `relation/7686369`
   in `assets/data/campusmap/osm/campusmap-osm.json`. See
   `campusmap-osm-review.md`.
-- **Release:** when the theme is ready, merge the theme's `develop` to its
-  `main`, then change `remote_theme` back to `uol-library/spacefinder` and
-  merge this repo's `develop`. The dataset modules here use `getSiteURL()`
-  and `getLogger()`, which are only in the theme's `develop`, so always push
-  the theme's `develop` before this repo's.
+- **Releasing another dataset** (art trail, campus map): delete its line from
+  `exclude:` in `_config.yml`. The dataset modules here use `getSiteURL()`
+  and `getLogger()`, so push the theme before this repo when both change.
+- The art trail leaflet PDF (`assets/data/art/data/`) isn't used by the
+  site: move it to `_reference/art/` too, if it doesn't need publishing.
 - Checking the campus map for updates is on hold, because its data isn't
   reliable.
 
