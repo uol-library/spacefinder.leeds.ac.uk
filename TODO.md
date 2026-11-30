@@ -100,6 +100,31 @@ working.
   and to say whether Chemistry 1.44/1.44a, Textiles G.33, Tim de Dombal and
   Worsley 8.038/8.039 are bookable (they're in the timetable but marked as
   not bookable).
+- **Content Security Policy** (after the release):
+  1. Theme: add `"integrity"` hashes for the CDN modules in the import map
+     (Leaflet, Leaflet.fullscreen, the locate control and a11y-dialog,
+     which have none), and move the inline `?embed` check in `head.html`
+     into a small external script.
+  2. Make `.htaccess` a Liquid template (front matter) that sets the
+     `Content-Security-Policy` header (`mod_headers`), with
+     `frame-ancestors 'self'` plus `embed: origins`, and other sources from
+     a `csp:` section in `_data/config.yml` (including report-only or
+     enforce). Sources: scripts and styles from `'self'`, unpkg.com and
+     cdn.jsdelivr.net (and googletagmanager.com if analytics is on); images
+     from `'self'`, `data:`, `*.tile.openstreetmap.org`,
+     server.arcgisonline.com and unpkg.com; fonts and data from `'self'`;
+     `object-src 'none'`, `base-uri 'self'`, `form-action 'self'`.
+  3. Liquid can't hash, and the github-pages gem turns off plugins, so have
+     `build-branch.sh` hash the remaining inline scripts (the import map,
+     the analytics snippet) and styles (`custom-head.html`) after the build
+     and write them into the built `.htaccess`. `style-src-attr
+     'unsafe-inline'` is probably needed for `style` attributes.
+  4. Use `Content-Security-Policy-Report-Only` on the dev site first, check
+     the console for violations, then enforce.
+
+  Integrity hashes on the site's own files are possible (added after the
+  build too) but add little, and only the import map's `"integrity"` covers
+  modules that `main.js` imports, in recent browsers only.
 - **Data fixes:** wrong campus map entries are matched to `relation/7686369`
   in `assets/data/campusmap/osm/campusmap-osm.json`. See
   `campusmap-osm-review.md`.
