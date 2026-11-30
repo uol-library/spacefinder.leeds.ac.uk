@@ -1,3 +1,4 @@
+.env
 _site
 node_modules
 assets/data/art/images/src

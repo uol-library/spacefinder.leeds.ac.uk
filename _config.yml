@@ -51,6 +51,7 @@ exclude:
   - .gitignore
   - .github
   - .vscode
+  - .env
   - vendor
   - package.json
   - package-lock.json

@@ -32,6 +32,7 @@
   "author": "Peter Edwards <p.l.edwards@leeds.ac.uk>",
   "license": "Apache-2.0",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "openid-client": "^5.6.1"
   }
 }
