@@ -3,6 +3,7 @@
 remote_theme: uol-library/spacefinder@develop
 environment: development
 url: "https://dev-spacefinder.library.leeds.ac.uk"
+google_analytics: ""  # keep development visits out of the live statistics
 # The same as exclude: in _config.yml, but without the datasets that are
 # only on the development server, so they are built and shown here. Jekyll
 # replaces lists rather than merging them, so this repeats the rest of the
