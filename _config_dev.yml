@@ -1,0 +1,25 @@
+# Settings for the development server, which override those in _config.yml.
+# Build with both files: npm run dev:build
+remote_theme: uol-library/spacefinder@develop
+environment: development
+url: "https://dev-spacefinder.library.leeds.ac.uk"
+# The same as exclude: in _config.yml, but without the datasets that are
+# only on the development server, so they are built and shown here. Jekyll
+# replaces lists rather than merging them, so this repeats the rest of the
+# list: keep the two in step.
+exclude:
+  - README.md
+  - TODO.md
+  - DEPLOYMENT.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/*
+  - .gitignore
+  - .github
+  - .vscode
+  - vendor
+  - package.json
+  - package-lock.json
+  # the full-size original photos of the artworks, which are only kept locally (see .gitignore)
+  - assets/data/art/images/src

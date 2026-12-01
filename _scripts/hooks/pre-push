@@ -1,0 +1,53 @@
+#!/bin/bash
+#
+# Git pre-push hook: when main or develop is pushed, builds the commit being
+# pushed into the build or build-dev branch and packages it in _builds/,
+# ready to copy to the web server (see _scripts/build-branch.sh). If the
+# build fails, the push is stopped, so the source never gets ahead of a
+# working build.
+#
+# Install it once per clone with `npm run hooks` (which runs
+# `git config core.hooksPath _scripts/hooks`).
+#
+# The build branches are kept in this clone. To push them to the same remote
+# as well (this force-pushes them, which needs permission to on the remote):
+#
+#   git config spacefinder.pushBuildBranches true
+#
+# To push without building:   SKIP_BUILD=1 git push
+#                    or:       git push --no-verify
+
+set -euo pipefail
+
+remote=$1
+zero=0000000000000000000000000000000000000000
+
+if [ -n "${SKIP_BUILD:-}" ]; then
+    echo "pre-push: SKIP_BUILD is set, so the site wasn't built" >&2
+    exit 0
+fi
+
+top=$(git rev-parse --show-toplevel)
+options=(--package)
+if [ "$(git config --bool spacefinder.pushBuildBranches || true)" = true ]; then
+    options+=(--push="$remote")
+fi
+
+# Git passes one line per ref being pushed: <local ref> <local sha> <remote ref> <remote sha>
+while read -r local_ref local_sha remote_ref remote_sha; do
+    case "$remote_ref" in
+        refs/heads/main)    branch=main ;;
+        refs/heads/develop) branch=develop ;;
+        *) continue ;;
+    esac
+    # Deleting the branch on the remote: nothing to build
+    [ "$local_sha" = "$zero" ] && continue
+
+    if ! "$top/_scripts/build-branch.sh" "${options[@]}" "$branch" "$local_sha" < /dev/null; then
+        echo "pre-push: the $branch build failed, so nothing was pushed." >&2
+        echo "pre-push: fix it, or push anyway with SKIP_BUILD=1 git push" >&2
+        exit 1
+    fi
+done
+
+exit 0

@@ -6,10 +6,23 @@
   "scripts": {
     "concat": "node _scripts/concat.js",
     "crontab": "node _scripts/cron.js",
-    "bulkUpdate": "node _scripts/bulkUpdateSpaces.js",
     "nextID": "node _scripts/nextID.js",
     "updateHours": "node _scripts/updateOpeningHoursLibCal.js",
-    "getHours": "node _scripts/getOpeningHoursLibCal.js"
+    "getHours": "node _scripts/getOpeningHoursLibCal.js",
+    "sustainability": "node _scripts/sustainability.js",
+    "osm": "node _scripts/osm.js",
+    "buildings": "node _scripts/buildings.js",
+    "routeStats": "node _scripts/routeStats.js",
+    "routeExport": "node _scripts/routeExport.js",
+    "timetable": "node _scripts/timetable.js",
+    "gfalHours": "node _scripts/gfalHours.js",
+    "build": "bundle exec jekyll build",
+    "serve": "bundle exec jekyll serve --config _config.yml",
+    "dev:build": "bundle exec jekyll build --config _config.yml,_config_dev.yml",
+    "dev:serve": "bundle exec jekyll serve --config _config.yml,_config_dev.yml",
+    "build:branch": "_scripts/build-branch.sh",
+    "hooks": "git config core.hooksPath _scripts/hooks",
+    "package": "_scripts/build-branch.sh --package"
   },
   "repository": {
     "type": "git",
@@ -19,6 +32,7 @@
   "author": "Peter Edwards <p.l.edwards@leeds.ac.uk>",
   "license": "Apache-2.0",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "openid-client": "^5.6.1"
   }
 }

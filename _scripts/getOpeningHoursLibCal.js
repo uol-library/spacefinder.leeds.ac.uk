@@ -4,6 +4,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+require('dotenv').config();
 
 const identityUrl = "https://leeds.libcal.com/1.1/oauth/token";
 const hoursUrl = "https://leeds.libcal.com/1.1/hours/";

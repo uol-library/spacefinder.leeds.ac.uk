@@ -6,3 +6,41 @@
     {%- if site.environment == "development" -%}
     <meta name="robots" content="noindex">
     {%- endif -%}
+    <style>
+        /* the University of Leeds logo in the top bar (_includes/site-logo.html) */
+        #top-bar nav > ul li.site-logo {
+            flex: 0 0 40px;
+            a { color: var(--topbar-color); }
+            #uol-logo { display: block; width: 40px; height: 40px; }
+            @media screen and (min-width: 1000px) {
+                flex-basis: 286px;
+                #uol-logo { width: 286px; }
+            }
+        }
+        /* artworks in the list (assets/data/art/art.mjs): image full width */
+        #listcontent .list-place.artwork {
+            .place-details .place-image {
+                width: 100%;
+                float: none;
+                margin: 0 0 1rem 0;
+            }
+            /* artworks in the list (assets/data/art/art.mjs): paragraph margins */
+            .section-about p {
+                padding: 0 0 1rem 0;
+            }
+            /* artworks in the list (assets/data/art/art.mjs): paragraph margins */
+            .section-images img {
+                width: 100%;
+                float: none;
+                margin: 0 0 1rem 0;
+            }
+        }
+        /* the selected building's outline (buildings.mjs) */
+        :root { --building-outline: #b0127a; }
+        path.building-outline {
+            stroke: var(--building-outline);
+            stroke-width: 3;
+            fill: var(--building-outline);
+            fill-opacity: .15;
+        }
+    </style>

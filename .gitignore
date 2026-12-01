@@ -1,3 +1,5 @@
+.env
 _site
-Gemfile.lock
 node_modules
+assets/data/art/images/src
+_builds
