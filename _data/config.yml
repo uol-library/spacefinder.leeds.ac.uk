@@ -47,13 +47,13 @@ routeAliases:
 datasources:
   - key: "spaces"
     label: "Study spaces"
-    icon: "icon-desk"
+    icon: "icon-spacefinder"
   - key: "buildings"
     label: "Campus Map"
     icon: "icon-marker"
   - key: "art"
     label: "Public Art Trail"
-    icon: "icon-views"
+    icon: "icon-sign-for-art"
     filters: false
     # the routes (data/*.geojson) are listed above the artworks with this heading
     overlays:
