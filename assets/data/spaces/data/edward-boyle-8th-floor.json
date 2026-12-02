@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/edward-boyle-8th-floor.jpg",
+            "contentUrl": "/assets/data/spaces/images/edward-boyle-8th-floor.jpg",
             "description": "A spacious room with large windows overlooking a grassy area with many individual desks and computers."
         },
         "address": {

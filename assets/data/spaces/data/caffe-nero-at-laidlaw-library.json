@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Caffe-Nero-Laidlaw.jpg",
+            "contentUrl": "/assets/data/spaces/images/Caffe-Nero-Laidlaw.jpg",
             "description": "Exterior photograph of the Caffè Nero logo on the window of the Laidlaw Library, with the stained glass windows of the Emmanuel Centre in the background"
         },
         "address": {

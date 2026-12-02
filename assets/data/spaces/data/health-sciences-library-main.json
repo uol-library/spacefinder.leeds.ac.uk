@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/health-sciences-library-main-area.jpg",
+            "contentUrl": "/assets/data/spaces/images/health-sciences-library-main-area.jpg",
             "description": "Large room with individual desks placed side by side, separated by light blue dividers."
         },
         "address": {

@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Laidlaw-library1.jpg",
+            "contentUrl": "/assets/data/spaces/images/Laidlaw-library1.jpg",
             "description": "Laidlaw library - 3rd floor silent study area"
         },
         "address": {

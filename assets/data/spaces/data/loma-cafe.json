@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Loma-Cafe.jpg",
+            "contentUrl": "/assets/data/spaces/images/Loma-Cafe.jpg",
             "description": "Interior photograph of the Loma Café showing the overhead lighting rig for the main seating area with the service area in the background"
         },
         "address": {

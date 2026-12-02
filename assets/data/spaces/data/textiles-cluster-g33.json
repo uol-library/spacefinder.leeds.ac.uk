@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/richard-hughes-entrance.jpg",
+            "contentUrl": "/assets/data/spaces/images/richard-hughes-entrance.jpg",
             "description": "Textiles Cluster - G.33"
         },
         "address": {

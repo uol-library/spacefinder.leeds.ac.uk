@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/brotherton-library-west.jpg",
+            "contentUrl": "/assets/data/spaces/images/brotherton-library-west.jpg",
             "description": "Colourful settees and high desks in a large double-height room with a skylight."
         },
         "address": {

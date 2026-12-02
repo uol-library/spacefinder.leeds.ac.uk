@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Caffe-Nero-Roger-Stevens1.jpg",
+            "contentUrl": "/assets/data/spaces/images/Caffe-Nero-Roger-Stevens1.jpg",
             "description": "Interior photograph of the service area at the Caffè Nero in the Roger Stevens building, showing the logo above, lighting and two members of staff"
         },
         "address": {

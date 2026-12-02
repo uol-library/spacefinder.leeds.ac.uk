@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Caffe-Nero-Business-School.jpg",
+            "contentUrl": "/assets/data/spaces/images/Caffe-Nero-Business-School.jpg",
             "description": "Interior photograph of the main service area in the Caffè Nero at Business School, showing its distinctive lighting, chiller cabinets and coffee machine"
         },
         "address": {

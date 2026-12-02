@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/cluster-fourman-o-p.jpg",
+            "contentUrl": "/assets/data/spaces/images/cluster-fourman-o-p.jpg",
             "description": "Worsley Building - 8.049O (Fourman)"
         },
         "address": {

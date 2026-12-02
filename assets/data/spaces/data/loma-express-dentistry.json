@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Loma-Express-Dentistry.jpg",
+            "contentUrl": "/assets/data/spaces/images/Loma-Express-Dentistry.jpg",
             "description": "Interior photograph of the serving hatch in Loma Express Dentistry, with a customer weraing a headscarf being served by a member of staff, and two customers partially seen in the foreground"
         },
         "address": {

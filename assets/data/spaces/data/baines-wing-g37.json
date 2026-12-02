@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Baines-Wing.jpg",
+            "contentUrl": "/assets/data/spaces/images/Baines-Wing.jpg",
             "description": "External photograph of the Baines Wing facade from University Road in the summer, with trees and a blue sky with some clouds"
         },
         "address": {

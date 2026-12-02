@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/edward-boyle-13th-floor.jpg",
+            "contentUrl": "/assets/data/spaces/images/edward-boyle-13th-floor.jpg",
             "description": "A brightly lit corridor with a high table on one side and individual seats looking out over an atrium."
         },
         "address": {

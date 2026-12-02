@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Esther-Simpson-Cafe.jpg",
+            "contentUrl": "/assets/data/spaces/images/Esther-Simpson-Cafe.jpg",
             "description": "Interior photogra[ph of the Esther Simpson Café showing the service area, including a cake display cabinet, fruit bowls and drink making equipment"
         },
         "address": {

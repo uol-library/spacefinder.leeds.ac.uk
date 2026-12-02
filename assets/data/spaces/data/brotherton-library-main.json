@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/brotherton-library-main.jpg",
+            "contentUrl": "/assets/data/spaces/images/brotherton-library-main.jpg",
             "description": "A large round reading room, with marble pillars supporting a high domed ceiling. Students are working at wooden desks."
         },
         "address": {

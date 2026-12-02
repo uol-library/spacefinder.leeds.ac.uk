@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/toasted.jpg",
+            "contentUrl": "/assets/data/spaces/images/toasted.jpg",
             "description": "Outdoor photograph of Toasted - a converted Ford Transit van - in Chancellor's Court"
         },
         "address": {

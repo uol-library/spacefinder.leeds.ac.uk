@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Refectory4.jpg",
+            "contentUrl": "/assets/data/spaces/images/Refectory4.jpg",
             "description": "Overhead, interior photograph of the Refectory, full of customers, taken from the balcony above the main dining area"
         },
         "address": {

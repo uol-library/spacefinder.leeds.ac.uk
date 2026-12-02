@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/1915.jpg",
+            "contentUrl": "/assets/data/spaces/images/1915.jpg",
             "description": "Interior photograph of the 1915 Café showing high stool seating, normal seating and part of the service counter"
         },
         "address": {

@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Affine.jpg",
+            "contentUrl": "/assets/data/spaces/images/Affine.jpg",
             "description": "Interior photograph of the Affine Café showing the service counter and seating, with multiple customers seated around tables  and two customers at the counter"
         },
         "address": {

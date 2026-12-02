@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/cluster-ingold.jpg",
+            "contentUrl": "/assets/data/spaces/images/cluster-ingold.jpg",
             "description": "Chemistry and Chemistry West Block - 1.46 (Ingold)"
         },
         "address": {

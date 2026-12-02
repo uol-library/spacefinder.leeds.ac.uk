@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/ecstoner-entrance.jpg",
+            "contentUrl": "/assets/data/spaces/images/ecstoner-entrance.jpg",
             "description": "E C Stoner Building - 6.61 - entrance"
         },
         "address": {

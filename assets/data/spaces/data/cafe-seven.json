@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Cafe-Seven.jpg",
+            "contentUrl": "/assets/data/spaces/images/Cafe-Seven.jpg",
             "description": "Interior photograph showing part of the Café Seven logo and part of the service and self-service areas"
         },
         "address": {

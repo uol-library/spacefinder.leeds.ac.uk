@@ -17,7 +17,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/1915.jpg",
+                "contentUrl": "/assets/data/spaces/images/1915.jpg",
                 "description": "Interior photograph of the 1915 Café showing high stool seating, normal seating and part of the service counter"
             },
             "address": {
@@ -226,7 +226,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Affine.jpg",
+                "contentUrl": "/assets/data/spaces/images/Affine.jpg",
                 "description": "Interior photograph of the Affine Café showing the service counter and seating, with multiple customers seated around tables  and two customers at the counter"
             },
             "address": {
@@ -429,7 +429,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-west-teaching-lab.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-west-teaching-lab.jpg",
                 "description": "Fine Art, History of Art and Cultural Studies - B16 (West Teaching Lab Lower)"
             },
             "address": {
@@ -626,7 +626,7 @@
             "email": "gfal@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Baines-Wing-Cafe.jpg",
+                "contentUrl": "/assets/data/spaces/images/Baines-Wing-Cafe.jpg",
                 "description": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets"
             },
             "address": {
@@ -835,7 +835,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Baines-Wing.jpg",
+                "contentUrl": "/assets/data/spaces/images/Baines-Wing.jpg",
                 "description": "External photograph of the Baines Wing facade from University Road in the summer, with trees and a blue sky with some clouds"
             },
             "address": {
@@ -990,7 +990,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Baines-Wing.jpg",
+                "contentUrl": "/assets/data/spaces/images/Baines-Wing.jpg",
                 "description": "External photograph of the Baines Wing facade from University Road in the summer, with trees and a blue sky with some clouds"
             },
             "address": {
@@ -1151,7 +1151,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Baines-Wing.jpg",
+                "contentUrl": "/assets/data/spaces/images/Baines-Wing.jpg",
                 "description": "External photograph of the Baines Wing facade from University Road in the summer, with trees and a blue sky with some clouds"
             },
             "address": {
@@ -1306,7 +1306,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Baines-Wing.jpg",
+                "contentUrl": "/assets/data/spaces/images/Baines-Wing.jpg",
                 "description": "External photograph of the Baines Wing facade from University Road in the summer, with trees and a blue sky with some clouds"
             },
             "address": {
@@ -1473,7 +1473,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Baines-Wing.jpg",
+                "contentUrl": "/assets/data/spaces/images/Baines-Wing.jpg",
                 "description": "External photograph of the Baines Wing facade from University Road in the summer, with trees and a blue sky with some clouds"
             },
             "address": {
@@ -1827,7 +1827,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/brotherton-library-main.jpg",
+                "contentUrl": "/assets/data/spaces/images/brotherton-library-main.jpg",
                 "description": "A large round reading room, with marble pillars supporting a high domed ceiling. Students are working at wooden desks."
             },
             "address": {
@@ -2102,7 +2102,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/brotherton-library-west.jpg",
+                "contentUrl": "/assets/data/spaces/images/brotherton-library-west.jpg",
                 "description": "Colourful settees and high desks in a large double-height room with a skylight."
             },
             "address": {
@@ -2371,7 +2371,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Cafe-Maia1.jpg",
+                "contentUrl": "/assets/data/spaces/images/Cafe-Maia1.jpg",
                 "description": "Interior photograph of the Café Maia, featuring the service area and seating and including a customer in a bright pink coat talking to a staff member"
             },
             "address": {
@@ -2586,7 +2586,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Cafe-Seven.jpg",
+                "contentUrl": "/assets/data/spaces/images/Cafe-Seven.jpg",
                 "description": "Interior photograph showing part of the Café Seven logo and part of the service and self-service areas"
             },
             "address": {
@@ -2777,7 +2777,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Caffe-Nero-Business-School.jpg",
+                "contentUrl": "/assets/data/spaces/images/Caffe-Nero-Business-School.jpg",
                 "description": "Interior photograph of the main service area in the Caffè Nero at Business School, showing its distinctive lighting, chiller cabinets and coffee machine"
             },
             "address": {
@@ -2998,7 +2998,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Caffe-Nero-Laidlaw.jpg",
+                "contentUrl": "/assets/data/spaces/images/Caffe-Nero-Laidlaw.jpg",
                 "description": "Exterior photograph of the Caffè Nero logo on the window of the Laidlaw Library, with the stained glass windows of the Emmanuel Centre in the background"
             },
             "address": {
@@ -3217,7 +3217,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Caffe-Nero-Roger-Stevens1.jpg",
+                "contentUrl": "/assets/data/spaces/images/Caffe-Nero-Roger-Stevens1.jpg",
                 "description": "Interior photograph of the service area at the Caffè Nero in the Roger Stevens building, showing the logo above, lighting and two members of staff"
             },
             "address": {
@@ -3438,7 +3438,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Charles-Thackrah.jpg",
+                "contentUrl": "/assets/data/spaces/images/Charles-Thackrah.jpg",
                 "description": "Interior photograph of five students in discussion in the Atrium of the Charles Thackrah building on the Ground Floor"
             },
             "address": {
@@ -3617,7 +3617,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-cape-g06.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-cape-g06.jpg",
                 "description": "Entrance to G06 at the corner of Woodhouse Lane and Clarendon Road (wheelchair access is available from the Engineering foyer via a lift)"
             },
             "address": {
@@ -3844,7 +3844,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-chem-140.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-chem-140.jpg",
                 "description": "Chemistry and Chemistry West Block - 140 (Cohen)"
             },
             "address": {
@@ -4023,7 +4023,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-chem-144.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-chem-144.jpg",
                 "description": "Photo showing the entrance to Chemistry 1.44 via the arch at the back of Clothworker's courtyard by the Great Hall"
             },
             "address": {
@@ -4190,7 +4190,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-chem-144.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-chem-144.jpg",
                 "description": "Photo showing the entrance to Chemistry 1.44 via the arch at the back of Clothworker's courtyard by the Great Hall"
             },
             "address": {
@@ -4375,7 +4375,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-ingold.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-ingold.jpg",
                 "description": "Chemistry and Chemistry West Block - 1.46 (Ingold)"
             },
             "address": {
@@ -5103,7 +5103,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-clothworkers-link.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-clothworkers-link.jpg",
                 "description": "Clothworkers' Building Link - 140 (Richard Hughes)"
             },
             "address": {
@@ -5288,7 +5288,7 @@
             "email": "gfal@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Parkinson-Court-Cafe4.jpg",
+                "contentUrl": "/assets/data/spaces/images/Parkinson-Court-Cafe4.jpg",
                 "description": "An overhead, interior photograph of the Costa Parkinson Court serving area and seating with blurred images of two customers"
             },
             "address": {
@@ -5515,7 +5515,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/ecstoner-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/ecstoner-entrance.jpg",
                 "description": "E C Stoner Building - 6.61 - entrance"
             },
             "address": {
@@ -5706,7 +5706,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/ecstoner-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/ecstoner-entrance.jpg",
                 "description": "E C Stoner Building - 6.62 - entrance"
             },
             "address": {
@@ -5891,7 +5891,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/ecstoner-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/ecstoner-entrance.jpg",
                 "description": "E C Stoner Building - 6.68 - entrance"
             },
             "address": {
@@ -6255,7 +6255,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Edit-Room.jpg",
+                "contentUrl": "/assets/data/spaces/images/Edit-Room.jpg",
                 "description": "Interior photograph of the Edit Room Café showing the bright lighting, some of the serving area and students seated around a number of tables"
             },
             "address": {
@@ -6464,7 +6464,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/edward-boyle-10th-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/edward-boyle-10th-floor.jpg",
                 "description": "A brightly lit room with casual benches for collaborative work and a long table with individual seats stretching across the floor."
             },
             "address": {
@@ -6715,7 +6715,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/edward-boyle-11th-and-12th-floors.jpg",
+                "contentUrl": "/assets/data/spaces/images/edward-boyle-11th-and-12th-floors.jpg",
                 "description": "A bright room with large wooden tables divided into individual study desks, where students are working."
             },
             "address": {
@@ -6954,7 +6954,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/edward-boyle-13th-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/edward-boyle-13th-floor.jpg",
                 "description": "A brightly lit corridor with a high table on one side and individual seats looking out over an atrium."
             },
             "address": {
@@ -7157,7 +7157,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/edward-boyle-8th-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/edward-boyle-8th-floor.jpg",
                 "description": "A spacious room with large windows overlooking a grassy area with many individual desks and computers."
             },
             "address": {
@@ -7426,7 +7426,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/edward-boyle-9th-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/edward-boyle-9th-floor.jpg",
                 "description": "Two students at a long table with plug sockets and integrated lights overlooking a grassy area."
             },
             "address": {
@@ -8220,7 +8220,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Esther-Simpson-Cafe.jpg",
+                "contentUrl": "/assets/data/spaces/images/Esther-Simpson-Cafe.jpg",
                 "description": "Interior photogra[ph of the Esther Simpson Café showing the service area, including a cake display cabinet, fruit bowls and drink making equipment"
             },
             "address": {
@@ -8441,7 +8441,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Fuse-Cafe.jpg",
+                "contentUrl": "/assets/data/spaces/images/Fuse-Cafe.jpg",
                 "description": "Interior photograph of the Fuse Cafe showing the serving area, chiller cabinets and part of the seating area"
             },
             "address": {
@@ -8650,7 +8650,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-west-teaching-lab-upper.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-west-teaching-lab-upper.jpg",
                 "description": "Fine Art, History of Art and Cultural Studies - G29 (West Teaching Lab Upper)"
             },
             "address": {
@@ -8847,7 +8847,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/health-sciences-library-collaborative-study-space.jpg",
+                "contentUrl": "/assets/data/spaces/images/health-sciences-library-collaborative-study-space.jpg",
                 "description": "Large space with high wooden ceiling, a skylight, lots of greenery, sofas, group desks and study booths."
             },
             "address": {
@@ -9271,7 +9271,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/health-sciences-library-main-area.jpg",
+                "contentUrl": "/assets/data/spaces/images/health-sciences-library-main-area.jpg",
                 "description": "Large room with individual desks placed side by side, separated by light blue dividers."
             },
             "address": {
@@ -9498,7 +9498,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Hugo-Camionette-Cafe1.jpg",
+                "contentUrl": "/assets/data/spaces/images/Hugo-Camionette-Cafe1.jpg",
                 "description": "Exterior photograph of Hugo, the Camionnette Café - a converted Citroën H Van - with Clothworker's Building Central in the backgournd"
             },
             "address": {
@@ -9677,7 +9677,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/irene-manton-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/irene-manton-entrance.jpg",
                 "description": "Irene Manton North - 7.96"
             },
             "address": {
@@ -9904,7 +9904,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-manton-790.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-manton-790.jpg",
                 "description": "Irene Manton South - 7.90"
             },
             "address": {
@@ -10143,7 +10143,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Laidlaw-library2.jpg",
+                "contentUrl": "/assets/data/spaces/images/Laidlaw-library2.jpg",
                 "description": "Laidlaw library - 2nd floor silent study area"
             },
             "address": {
@@ -10364,7 +10364,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Laidlaw-library1.jpg",
+                "contentUrl": "/assets/data/spaces/images/Laidlaw-library1.jpg",
                 "description": "Laidlaw library - 3rd floor silent study area"
             },
             "address": {
@@ -10585,7 +10585,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/laidlaw-library-3rd-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/laidlaw-library-3rd-floor.jpg",
                 "description": "Staircase leading up to level 3 of the Laidlaw Library, with a high ceiling, lots of natural lighting, desks and chairs."
             },
             "address": {
@@ -10806,7 +10806,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/laidlaw-library-2nd-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/laidlaw-library-2nd-floor.jpg",
                 "description": "A silent study room with big windows, individual desks separated by dividers, some with computers."
             },
             "address": {
@@ -11033,7 +11033,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Laidlaw-library5.jpg",
+                "contentUrl": "/assets/data/spaces/images/Laidlaw-library5.jpg",
                 "description": "Laidlaw library - Footsteps fund room"
             },
             "address": {
@@ -11266,7 +11266,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/laidlaw-library-ground-floor.jpg",
+                "contentUrl": "/assets/data/spaces/images/laidlaw-library-ground-floor.jpg",
                 "description": "A group study room with a large table, a display screen and six chairs."
             },
             "address": {
@@ -11481,7 +11481,7 @@
             "email": "library@leeds.ac.uk",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/LanguageZone.jpg",
+                "contentUrl": "/assets/data/spaces/images/LanguageZone.jpg",
                 "description": "Interior photograph of part of the Language Zone, showing multiple workstations arranged radially around a central pullar with students at work, and light streaming in through the window"
             },
             "address": {
@@ -12281,7 +12281,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Loma-Cafe.jpg",
+                "contentUrl": "/assets/data/spaces/images/Loma-Cafe.jpg",
                 "description": "Interior photograph of the Loma Café showing the overhead lighting rig for the main seating area with the service area in the background"
             },
             "address": {
@@ -12502,7 +12502,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Loma-Express-Dentistry.jpg",
+                "contentUrl": "/assets/data/spaces/images/Loma-Express-Dentistry.jpg",
                 "description": "Interior photograph of the serving hatch in Loma Express Dentistry, with a customer weraing a headscarf being served by a member of staff, and two customers partially seen in the foreground"
             },
             "address": {
@@ -16507,7 +16507,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-psychology-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-psychology-entrance.jpg",
                 "description": "Psychology (37 and 41 University Road) - 1.43"
             },
             "address": {
@@ -16722,7 +16722,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-psychology-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-psychology-entrance.jpg",
                 "description": "Psychology (37 and 41 University Road) - 1.45"
             },
             "address": {
@@ -16955,7 +16955,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/Refectory4.jpg",
+                "contentUrl": "/assets/data/spaces/images/Refectory4.jpg",
                 "description": "Overhead, interior photograph of the Refectory, full of customers, taken from the balcony above the main dining area"
             },
             "address": {
@@ -17745,7 +17745,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/richard-hughes-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/richard-hughes-entrance.jpg",
                 "description": "Textiles Cluster - G.33"
             },
             "address": {
@@ -17936,7 +17936,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/richard-hughes-entrance.jpg",
+                "contentUrl": "/assets/data/spaces/images/richard-hughes-entrance.jpg",
                 "description": "Textiles Cluster - G.34"
             },
             "address": {
@@ -18316,7 +18316,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/toasted.jpg",
+                "contentUrl": "/assets/data/spaces/images/toasted.jpg",
                 "description": "Outdoor photograph of Toasted - a converted Ford Transit van - in Chancellor's Court"
             },
             "address": {
@@ -19343,7 +19343,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-fourman-o-p.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-fourman-o-p.jpg",
                 "description": "Worsley Building - 8.049O (Fourman)"
             },
             "address": {
@@ -19504,7 +19504,7 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "/assets/photos/cluster-fourman-o-p.jpg",
+                "contentUrl": "/assets/data/spaces/images/cluster-fourman-o-p.jpg",
                 "description": "Worsley Building - 8.049P (Fourman)"
             },
             "address": {

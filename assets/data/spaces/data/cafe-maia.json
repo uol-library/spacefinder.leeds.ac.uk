@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Cafe-Maia1.jpg",
+            "contentUrl": "/assets/data/spaces/images/Cafe-Maia1.jpg",
             "description": "Interior photograph of the Café Maia, featuring the service area and seating and including a customer in a bright pink coat talking to a staff member"
         },
         "address": {

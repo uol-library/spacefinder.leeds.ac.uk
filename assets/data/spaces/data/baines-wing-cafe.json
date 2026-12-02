@@ -16,7 +16,7 @@
         "email": "gfal@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Baines-Wing-Cafe.jpg",
+            "contentUrl": "/assets/data/spaces/images/Baines-Wing-Cafe.jpg",
             "description": "Interior photograph of the Baines Wing Café showing students seated at a round table in front of the serving area and chiller cabinets"
         },
         "address": {

@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/laidlaw-library-ground-floor.jpg",
+            "contentUrl": "/assets/data/spaces/images/laidlaw-library-ground-floor.jpg",
             "description": "A group study room with a large table, a display screen and six chairs."
         },
         "address": {

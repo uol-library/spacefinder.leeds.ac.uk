@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Fuse-Cafe.jpg",
+            "contentUrl": "/assets/data/spaces/images/Fuse-Cafe.jpg",
             "description": "Interior photograph of the Fuse Cafe showing the serving area, chiller cabinets and part of the seating area"
         },
         "address": {

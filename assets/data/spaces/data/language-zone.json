@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/LanguageZone.jpg",
+            "contentUrl": "/assets/data/spaces/images/LanguageZone.jpg",
             "description": "Interior photograph of part of the Language Zone, showing multiple workstations arranged radially around a central pullar with students at work, and light streaming in through the window"
         },
         "address": {

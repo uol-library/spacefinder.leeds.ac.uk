@@ -38,7 +38,7 @@ The theme includes layouts and includes, but the following files **must** be in 
 Other files included in this repository cover things like:
 
 * Icons - using icons in `assets/favicons` and the file `_includes/favicons.html`
-* Photos for spaces in `assets/photos`
+* Photos for spaces in `assets/data/spaces/images`
 * Utilities - scripts to perform tasks such as:
   * Updating opening times using a remote JSON feed
   * Performing bulk updates on space data

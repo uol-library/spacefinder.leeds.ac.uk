@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Edit-Room.jpg",
+            "contentUrl": "/assets/data/spaces/images/Edit-Room.jpg",
             "description": "Interior photograph of the Edit Room Café showing the bright lighting, some of the serving area and students seated around a number of tables"
         },
         "address": {

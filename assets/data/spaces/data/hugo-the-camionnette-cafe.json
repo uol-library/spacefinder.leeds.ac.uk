@@ -16,7 +16,7 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/Hugo-Camionette-Cafe1.jpg",
+            "contentUrl": "/assets/data/spaces/images/Hugo-Camionette-Cafe1.jpg",
             "description": "Exterior photograph of Hugo, the Camionnette Café - a converted Citroën H Van - with Clothworker's Building Central in the backgournd"
         },
         "address": {

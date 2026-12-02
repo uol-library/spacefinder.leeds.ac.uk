@@ -16,7 +16,7 @@
         "email": "library@leeds.ac.uk",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "/assets/photos/edward-boyle-9th-floor.jpg",
+            "contentUrl": "/assets/data/spaces/images/edward-boyle-9th-floor.jpg",
             "description": "Two students at a long table with plug sockets and integrated lights overlooking a grassy area."
         },
         "address": {
