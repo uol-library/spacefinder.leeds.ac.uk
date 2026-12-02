@@ -6,6 +6,8 @@
  * (_data/crontab.json). Run npm run concat afterwards to rebuild data.json.
  *
  * Each "job" should be a JSON object with a date (d-m-yyyy) and updates array.
+ * Jobs dated today or earlier are run, oldest first, and removed from the
+ * crontab, so a job is run by the first run on or after its date.
  *
  * Updates match spaces on whatever field is specified in the match property of
  * an update, with the value given in the term property of the update. This way,
@@ -38,14 +40,38 @@ const path = require('path');
 const dataDir = path.resolve( __dirname, '../assets/data/spaces/data' );
 const crontab = fs.readFileSync( path.resolve( __dirname, '../_data/crontab.json' ), { encoding: 'utf8' } );
 const cronJSON = JSON.parse( crontab );
-const today = new Date();
-const checkDay = today.getDate() + '-' + ( today.getMonth() + 1 ) + '-' + today.getFullYear();
+/* a job's date (d-m-yyyy) as a Date at midnight, or null if it isn't one */
+function jobDate( job ) {
+    const m = String( job.date ).match( /^(\d{1,2})-(\d{1,2})-(\d{4})$/ );
+    if ( ! m ) {
+        return null;
+    }
+    const d = new Date( +m[3], +m[2] - 1, +m[1] );
+    return d.getDate() == +m[1] && d.getMonth() == +m[2] - 1 ? d : null;
+}
+const now = new Date();
+const today = new Date( now.getFullYear(), now.getMonth(), now.getDate() );
 const newCrontab = {jobs:[]};
 let updateCrontab = false;
+/* jobs dated today or earlier are run (in date order), so the weekly job
+   (_scripts/weekly.sh) catches up with any dated since it last ran */
+const due = [];
 cronJSON.jobs.forEach( job => {
-    /* first match the date */
-    if ( job.date == checkDay ) {
-        /* match for today - flag crontab file for update and loop through space files */
+    const d = jobDate( job );
+    if ( ! d ) {
+        console.error( 'Skipping a job with a date that should be d-m-yyyy: ' + JSON.stringify( job.date ) );
+        process.exitCode = 1;
+    }
+    if ( d && d <= today ) {
+        due.push( { job, d } );
+    } else {
+        /* retain jobs for later dates */
+        newCrontab.jobs.push( job );
+    }
+});
+due.sort( ( a, b ) => a.d - b.d ).forEach( ( { job } ) => {
+    {
+        console.log( 'Running the job for ' + job.date );
         updateCrontab = true;
         const spacefiles = fs.readdirSync( dataDir, { encoding: 'utf8' } );
         spacefiles.forEach( filename => {
@@ -76,9 +102,6 @@ cronJSON.jobs.forEach( job => {
                 }
             }
         });
-    } else {
-        /* retain any non-matching jobs */
-        newCrontab.jobs.push(job);
     }
 });
 /* if any dates have been processed, rewrite the crontab file omitting the matched data */

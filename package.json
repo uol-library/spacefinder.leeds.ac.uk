@@ -16,6 +16,7 @@
     "routeExport": "node _scripts/routeExport.js",
     "timetable": "node _scripts/timetable.js",
     "gfalHours": "node _scripts/gfalHours.js",
+    "weekly": "_scripts/weekly.sh",
     "build": "bundle exec jekyll build",
     "serve": "bundle exec jekyll serve --config _config.yml",
     "dev:build": "bundle exec jekyll build --config _config.yml,_config_dev.yml",
