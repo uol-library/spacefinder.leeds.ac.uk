@@ -26,6 +26,15 @@ routing: "history"
 routeAliases:
   space: spaces
 ##########################################################################
+# When the data saved on a visitor's device is refreshed
+#
+# If the visitor accepts performance cookies, the datasets are saved in
+# their browser, and used until the site is next built, or until this day
+# and time (in the visitor's time zone). The opening times are updated on
+# Monday mornings.
+##########################################################################
+cacheRefresh: "monday 06:00"
+##########################################################################
 # Datasets
 #
 # Each dataset is a folder in assets/data named after its key, containing:
