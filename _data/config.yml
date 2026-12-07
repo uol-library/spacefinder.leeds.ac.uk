@@ -35,6 +35,14 @@ routeAliases:
 ##########################################################################
 cacheRefresh: "monday 06:00"
 ##########################################################################
+# Using the app offline
+#
+# Registers the service worker in sw.js, which keeps a copy of the app's
+# files so that it opens without a connection (the map tiles aren't kept),
+# if the visitor accepts performance cookies.
+##########################################################################
+serviceWorker: true
+##########################################################################
 # Datasets
 #
 # Each dataset is a folder in assets/data named after its key, containing:
