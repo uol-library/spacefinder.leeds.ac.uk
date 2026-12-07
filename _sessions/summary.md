@@ -96,7 +96,8 @@ Sessions on 27 and 28 October, on the theme's `develop` branch.
   repository; certificate request configs in `ssl/` for both servers
   (sapphire added to prd; eprints-migration removed); `equipment` removed
   from `gitSync.sh`. The README and shared files are the same on both
-  branches.
+  branches. Its own work log, in `_sessions/summary.md` in that
+  repository, covers packaging it as tarballs to deploy without git.
 - **Ruby 3.3:** the site needs Ruby 3.3.9 (`.ruby-version`, through rvm) so
   nokogiri and activesupport stay at their patched versions, which cleared
   15 of 16 Dependabot alerts. The last (rubyzip) needs the `github-pages`
@@ -127,7 +128,56 @@ Sessions on 27 and 28 October, on the theme's `develop` branch.
   entrance), with photo upload from a phone. The findings and photos are
   to go into the data after the campus visit.
 
+## 3 to 7 December: Leaflet 2, offline use and Christmas hours
+
+- **Leaflet 2:** the theme uses Leaflet 2.0.0-beta.6 (it was on
+  2.0.0-alpha.1) and Leaflet.markercluster 2.0.0, in place of its own
+  `clusterer.mjs`.
+  - The fullscreen button is now Leaflet's own.
+  - Zooming to a place waits until the map and clusters have stopped
+    moving.
+  - The about pages credit markercluster and the locate control.
+  - Hovering over a cluster shows the area it covers.
+- **Release notes:** the theme's `RELEASE.md` (not committed) has the top
+  10 changes since 0.9.1, for the 1.0.0 release on GitHub. The release
+  waits for the data checks, the new photos and more testing.
+- **Web app:** the site's manifest (`assets/favicons/site.webmanifest`) has
+  the right start URL, scope and icons, and a theme colour for the top bar.
+  So Spacefinder can be installed on a phone's home screen.
+- **Offline use:** a service worker (the theme's
+  `_includes/service-worker.js`, served from each site's `sw.js`) keeps the
+  site's files, so the app opens without a connection.
+  - It is switched on with `serviceWorker: true` in `_data/config.yml`.
+  - It only runs if the visitor accepts performance cookies. If they
+    withdraw consent, it is removed and its saved files are deleted.
+  - The cookie banner says so, and `npm run test:offline` in the theme
+    tests it.
+- **Christmas opening hours:** the Great Food at Leeds page now has tabs
+  for winter and general opening hours, and `gfalHours.js` read the winter
+  table. So the 7 December weekly update gave six cafés their winter hours
+  a week early.
+  - `gfalHours.js` now reads the "General opening hours" table. It also
+    leaves alone any café that still has hours waiting in the crontab.
+  - The six cafés are back on this week's hours.
+  - `_data/crontab.json` has jobs for 12 and 21 December, 24 December
+    (everything closed), and 4, 11 and 18 January.
+  - Assumptions: the Caffè Neros close over Christmas, the Refectory's
+    weekend hours on 9–10 January are 10am–2pm, and Parkinson Court is open
+    on Wednesday 23 December.
+- **Branches:** main and develop are pushed in both repositories: at
+  `b37cef2` in the theme and `5a9b26f` in the site. The site's workflows are still off, so the dev site wasn't
+  rebuilt. The sites are to be built by hand and deployed on 8 December.
+
 ## Still to do
+
+- Run `npm run weekly` (or `npm run crontab`) and deploy:
+  - on or after Saturday 12 December (Monday 14 December is fine);
+  - on Monday 21 December;
+  - between 24 and 28 December, when everything is closed;
+  - on Mondays 4, 11 and 18 January.
+
+  The `cron-updates` workflow is off, so the jobs only run by hand.
+- Publish the theme's 1.0.0 release from `RELEASE.md`.
 
 - Deploy the current build, and switch to `spacefinder.leeds.ac.uk` once
   the Sectigo certificate is in place; then turn off GitHub Pages and
