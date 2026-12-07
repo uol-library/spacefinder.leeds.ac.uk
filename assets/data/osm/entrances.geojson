@@ -371,26 +371,6 @@
         },
         {
             "type": "Feature",
-            "id": "node/1668111640",
-            "properties": {
-                "osm": "node/1668111640",
-                "building": "way/242051610",
-                "tags": {
-                    "bicycle": "private",
-                    "entrance": "yes",
-                    "foot": "private"
-                }
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -1.5547186,
-                    53.809327
-                ]
-            }
-        },
-        {
-            "type": "Feature",
             "id": "node/2496107867",
             "properties": {
                 "osm": "node/2496107867",
@@ -422,8 +402,28 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -1.5544328,
-                    53.8094641
+                    -1.5544392,
+                    53.8094691
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "id": "node/14426616812",
+            "properties": {
+                "osm": "node/14426616812",
+                "building": "way/242051610",
+                "tags": {
+                    "bicycle": "private",
+                    "entrance": "yes",
+                    "foot": "private"
+                }
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.554734,
+                    53.8093173
                 ]
             }
         },
@@ -1113,7 +1113,8 @@
                 "building": "way/985764205",
                 "tags": {
                     "entrance": "exit",
-                    "exit": "emergency"
+                    "exit": "emergency",
+                    "level": "0"
                 }
             },
             "geometry": {
@@ -1131,8 +1132,10 @@
                 "osm": "node/10212939504",
                 "building": "way/985764205",
                 "tags": {
-                    "door": "automatic",
+                    "automatic_door": "motion",
+                    "door": "hinged",
                     "entrance": "main",
+                    "level": "0",
                     "wheelchair": "yes"
                 }
             },
@@ -1152,14 +1155,15 @@
                 "building": "way/985764205",
                 "tags": {
                     "door": "automatic",
-                    "entrance": "yes"
+                    "entrance": "yes",
+                    "level": "0"
                 }
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
                     -1.5540647,
-                    53.80899
+                    53.8089776
                 ]
             }
         },
@@ -1171,7 +1175,8 @@
                 "building": "way/985764205",
                 "tags": {
                     "entrance": "exit",
-                    "exit": "emergency"
+                    "exit": "emergency",
+                    "level": "0"
                 }
             },
             "geometry": {
@@ -1190,14 +1195,15 @@
                 "building": "way/985764205",
                 "tags": {
                     "entrance": "exit",
-                    "exit": "emergency"
+                    "exit": "emergency",
+                    "level": "0"
                 }
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -1.5542812,
-                    53.8094428
+                    -1.5542796,
+                    53.8094554
                 ]
             }
         },
@@ -1209,7 +1215,8 @@
                 "building": "way/985764205",
                 "tags": {
                     "access": "private",
-                    "entrance": "service"
+                    "entrance": "service",
+                    "level": "0"
                 }
             },
             "geometry": {
@@ -1228,7 +1235,8 @@
                 "building": "way/985764205",
                 "tags": {
                     "access": "private",
-                    "entrance": "service"
+                    "entrance": "service",
+                    "level": "0"
                 }
             },
             "geometry": {

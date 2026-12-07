@@ -25,12 +25,12 @@
             "streetAddress": "Sir William Henry Bragg Building, Woodhouse Lane",
             "postalCode": "LS2 9JT"
         },
-        "latitude": 53.8090918,
-        "longitude": -1.5542261,
+        "latitude": 53.809091,
+        "longitude": -1.5542082,
         "geo": {
             "@type": "GeoShape",
             "polygon": [
-                "53.8092459 -1.5541172 53.8094389 -1.5541034 53.8094419 -1.5542398 53.8094428 -1.5542812 53.8094453 -1.5543982 53.809297 -1.5546728 53.8092288 -1.5546759 53.8092277 -1.5545991 53.8092125 -1.554599 53.8091972 -1.5545989 53.8091867 -1.5545811 53.8091762 -1.5545633 53.809096 -1.5545714 53.808769 -1.5545996 53.8087666 -1.5544534 53.808728 -1.5544543 53.8086988 -1.5544551 53.8086977 -1.5543465 53.8087248 -1.5543448 53.8087642 -1.5543421 53.8087634 -1.5541436 53.8089915 -1.5541347 53.80899 -1.5540647 53.8089884 -1.5540048 53.8088552 -1.5540135 53.8088498 -1.5537748 53.8090751 -1.5537602 53.8092887 -1.5537463 53.8092913 -1.5538598 53.8092941 -1.5539849 53.8092428 -1.5539883 53.8092433 -1.5540223 53.8092459 -1.5541172"
+                "53.8092459 -1.5541172 53.8094348 -1.5540998 53.8094347 -1.5541735 53.8094353 -1.5542469 53.8094552 -1.5542458 53.8094554 -1.5542796 53.8094551 -1.554325 53.809431 -1.5543761 53.8094238 -1.5543905 53.8093563 -1.5545294 53.8093205 -1.554529 53.8093203 -1.5545532 53.8093199 -1.554597 53.8092881 -1.554661 53.8092678 -1.5546618 53.8092281 -1.5546635 53.8092277 -1.5545991 53.8092125 -1.554599 53.8091972 -1.5545989 53.8091867 -1.5545811 53.8091762 -1.5545633 53.809175 -1.5545407 53.8091094 -1.5545441 53.8089487 -1.5545525 53.8087595 -1.5545608 53.8087562 -1.5543411 53.8087556 -1.554298 53.8087276 -1.5543005 53.8086984 -1.5543024 53.8086981 -1.5542538 53.8087267 -1.554253 53.8087608 -1.5542495 53.8087575 -1.5541357 53.8089781 -1.5541223 53.8089776 -1.5540647 53.808976 -1.5540066 53.8088552 -1.5540135 53.8088498 -1.5537748 53.8090751 -1.5537602 53.8092887 -1.5537463 53.8092913 -1.5538598 53.8092941 -1.5539849 53.8092428 -1.5539883 53.8092433 -1.5540223 53.8092459 -1.5541172"
             ]
         },
         "sameAs": [
@@ -42,7 +42,7 @@
                 "@type": "PropertyValue",
                 "propertyID": "building:levels",
                 "name": "Levels",
-                "value": 5
+                "value": 6
             },
             {
                 "@type": "PropertyValue",
@@ -89,6 +89,12 @@
                         "name": "Entrance type",
                         "alternateName": "entrance",
                         "value": "exit"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     }
                 ]
             },
@@ -118,9 +124,21 @@
                     },
                     {
                         "@type": "LocationFeatureSpecification",
+                        "name": "automatic_door",
+                        "alternateName": "automatic_door",
+                        "value": "motion"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
                         "name": "door",
                         "alternateName": "door",
-                        "value": "automatic"
+                        "value": "hinged"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     }
                 ]
             },
@@ -133,7 +151,7 @@
                     "propertyID": "osm",
                     "value": "node/13948575500"
                 },
-                "latitude": 53.80899,
+                "latitude": 53.8089776,
                 "longitude": -1.5540647,
                 "amenityFeature": [
                     {
@@ -147,6 +165,12 @@
                         "name": "door",
                         "alternateName": "door",
                         "value": "automatic"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     }
                 ]
             },
@@ -167,6 +191,12 @@
                         "name": "Entrance type",
                         "alternateName": "entrance",
                         "value": "exit"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     }
                 ]
             },
@@ -179,14 +209,20 @@
                     "propertyID": "osm",
                     "value": "node/13948625803"
                 },
-                "latitude": 53.8094428,
-                "longitude": -1.5542812,
+                "latitude": 53.8094554,
+                "longitude": -1.5542796,
                 "amenityFeature": [
                     {
                         "@type": "LocationFeatureSpecification",
                         "name": "Entrance type",
                         "alternateName": "entrance",
                         "value": "exit"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     }
                 ]
             },
@@ -207,6 +243,12 @@
                         "name": "Entrance type",
                         "alternateName": "entrance",
                         "value": "service"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     },
                     {
                         "@type": "LocationFeatureSpecification",
@@ -233,6 +275,12 @@
                         "name": "Entrance type",
                         "alternateName": "entrance",
                         "value": "service"
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "level",
+                        "alternateName": "level",
+                        "value": "0"
                     },
                     {
                         "@type": "LocationFeatureSpecification",

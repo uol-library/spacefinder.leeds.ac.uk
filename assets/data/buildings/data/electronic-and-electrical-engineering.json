@@ -30,12 +30,12 @@
             "streetAddress": "",
             "postalCode": "LS2 9JT"
         },
-        "latitude": 53.8094345,
-        "longitude": -1.554912,
+        "latitude": 53.8094355,
+        "longitude": -1.5549306,
         "geo": {
             "@type": "GeoShape",
             "polygon": [
-                "53.8095611 -1.555007 53.8094922 -1.5551474 53.8094601 -1.5552129 53.8094213 -1.5552923 53.8092974 -1.5555456 53.8092745 -1.5555089 53.8092123 -1.5554093 53.8092461 -1.5553382 53.8093404 -1.5551401 53.8092338 -1.5549659 53.8093475 -1.55475 53.809327 -1.5547186 53.809297 -1.5546728 53.8094453 -1.5543982 53.8094641 -1.5544328 53.8094872 -1.5544751 53.809502 -1.5544527 53.8096097 -1.5546301 53.8096351 -1.5546056 53.809664 -1.5546554 53.8097014 -1.5547346 53.8096471 -1.5548455 53.8096265 -1.5548898 53.8095611 -1.555007"
+                "53.8095611 -1.555007 53.8094922 -1.5551474 53.8094601 -1.5552129 53.8094213 -1.5552923 53.8092974 -1.5555456 53.8092745 -1.5555089 53.8092123 -1.5554093 53.8092461 -1.5553382 53.8093404 -1.5551401 53.8092338 -1.5549659 53.809338 -1.5547641 53.8093173 -1.554734 53.8092905 -1.5546913 53.8093641 -1.5545499 53.8094202 -1.5546264 53.8094849 -1.5544967 53.8094238 -1.5543905 53.809431 -1.5543761 53.8094691 -1.5544392 53.8094861 -1.5544699 53.8094931 -1.5544825 53.8095072 -1.5544569 53.8096097 -1.5546301 53.8096351 -1.5546056 53.809664 -1.5546554 53.8097014 -1.5547346 53.8096471 -1.5548455 53.8096265 -1.5548898 53.8095611 -1.555007"
             ]
         },
         "sameAs": [
@@ -98,26 +98,6 @@
                 "identifier": {
                     "@type": "PropertyValue",
                     "propertyID": "osm",
-                    "value": "node/1668111640"
-                },
-                "latitude": 53.809327,
-                "longitude": -1.5547186,
-                "amenityFeature": [
-                    {
-                        "@type": "LocationFeatureSpecification",
-                        "name": "Entrance type",
-                        "alternateName": "entrance",
-                        "value": "yes"
-                    }
-                ]
-            },
-            {
-                "@type": "Place",
-                "additionalType": "https://wiki.openstreetmap.org/wiki/Key:entrance",
-                "name": "Entrance",
-                "identifier": {
-                    "@type": "PropertyValue",
-                    "propertyID": "osm",
                     "value": "node/2496107867"
                 },
                 "latitude": 53.809664,
@@ -140,8 +120,28 @@
                     "propertyID": "osm",
                     "value": "node/9347161672"
                 },
-                "latitude": 53.8094641,
-                "longitude": -1.5544328,
+                "latitude": 53.8094691,
+                "longitude": -1.5544392,
+                "amenityFeature": [
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "Entrance type",
+                        "alternateName": "entrance",
+                        "value": "yes"
+                    }
+                ]
+            },
+            {
+                "@type": "Place",
+                "additionalType": "https://wiki.openstreetmap.org/wiki/Key:entrance",
+                "name": "Entrance",
+                "identifier": {
+                    "@type": "PropertyValue",
+                    "propertyID": "osm",
+                    "value": "node/14426616812"
+                },
+                "latitude": 53.8093173,
+                "longitude": -1.554734,
                 "amenityFeature": [
                     {
                         "@type": "LocationFeatureSpecification",
