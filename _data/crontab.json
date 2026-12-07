@@ -1,3 +1,2470 @@
 {
-    "jobs": []
+    "jobs": [
+        {
+            "date": "12-12-2026",
+            "updates": [
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 7,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 10,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 8,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 3,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 4,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 9,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 87,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "19:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday",
+                            "opens": "10:00:00",
+                            "closes": "19:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday",
+                            "opens": "10:00:00",
+                            "closes": "19:00:00"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 6,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 1,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 2,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 85,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "21-12-2026",
+            "updates": [
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 7,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 10,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 8,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 3,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 4,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 9,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 84,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 86,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 87,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 88,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 6,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 11,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "24-12-2026",
+            "updates": [
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 7,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 10,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 8,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 3,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 4,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 9,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 84,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 86,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 87,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 88,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 6,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "4-1-2027",
+            "updates": [
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 7,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday",
+                            "opens": "10:00:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday",
+                            "opens": "10:00:00",
+                            "closes": "14:00:00"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 10,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 8,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 3,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 4,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 9,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 84,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 86,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 87,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "21:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "19:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday",
+                            "opens": "10:00:00",
+                            "closes": "19:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday",
+                            "opens": "10:00:00",
+                            "closes": "19:00:00"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 88,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 6,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "11-1-2027",
+            "updates": [
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 7,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "18:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday",
+                            "opens": "10:00:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday",
+                            "opens": "10:00:00",
+                            "closes": "14:00:00"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 10,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 8,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 3,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 4,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "17:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 9,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 87,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "20:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "20:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "20:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "20:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "18:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday",
+                            "opens": "10:00:00",
+                            "closes": "19:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday",
+                            "opens": "10:00:00",
+                            "closes": "19:00:00"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 6,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "16:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 1,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 2,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "15:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 85,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:30:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:30:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:30:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:30:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:30:00",
+                            "closes": "14:00:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                },
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 11,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "11:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "11:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "11:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "11:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "11:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "18-1-2027",
+            "updates": [
+                {
+                    "match": "mainEntity.identifier",
+                    "term": 11,
+                    "field": "mainEntity.openingHoursSpecification",
+                    "value": [
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Monday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Tuesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Wednesday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Thursday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Friday",
+                            "opens": "08:00:00",
+                            "closes": "14:30:00"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Saturday"
+                        },
+                        {
+                            "@type": "OpeningHoursSpecification",
+                            "dayOfWeek": "https://schema.org/Sunday"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
 }

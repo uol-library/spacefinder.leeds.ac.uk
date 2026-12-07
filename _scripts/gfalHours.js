@@ -13,6 +13,14 @@
  * A space is left unchanged, and the row reported, if the service update
  * doesn't start with "Open" or the hours can't be read completely.
  *
+ * At times the page has more than one table, in tabs (e.g. "Winter opening
+ * hours" and "General opening hours"). The one after the heading "General
+ * opening hours" is used, or the only table if there's just one. Hours for
+ * holidays are scheduled in _data/crontab.json instead, as the tables give
+ * them as text for particular dates. A space with hours waiting in the
+ * crontab is left unchanged, so this doesn't undo them before they've all
+ * been applied.
+ *
  * Usage:
  *   node _scripts/gfalHours.js              fetch the page and update spaces
  *   node _scripts/gfalHours.js --dry-run    report what would change without writing anything
@@ -28,6 +36,8 @@ const path = require('path');
 
 const API_URL    = 'https://gfal.leeds.ac.uk/wp-json/wp/v2/pages?slug=opening-hours';
 const SPACES_DIR = path.resolve(__dirname, '../assets/data/spaces/data');
+const CRONTAB    = path.resolve(__dirname, '../_data/crontab.json');
+const HEADING    = /general opening hours/i;
 const DAYS       = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 const args   = process.argv.slice(2);
@@ -132,9 +142,22 @@ async function loadPage() {
     return pages[0];
 }
 
+/* The table of general opening hours: the one whose nearest heading before it says so, or the only one */
+function findTable(html) {
+    const tables = [...html.matchAll(/<table[\s\S]*?<\/table>/gi)];
+    if (!tables.length) throw new Error('No table found on the opening hours page');
+    if (tables.length === 1) return tables[0][0];
+    // headings, not just text, as the tabs' titles come before all the tables
+    const headings = [...html.matchAll(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi)].map(m => ({ at: m.index, text: toText(m[2]) }));
+    for (const table of tables) {
+        const before = headings.filter(h => h.at < table.index).pop();
+        if (before && HEADING.test(before.text)) return table[0];
+    }
+    throw new Error(`The opening hours page has ${tables.length} tables, and none has the heading "General opening hours"`);
+}
+
 function parseTable(html) {
-    const table = (html.match(/<table[\s\S]*?<\/table>/i) || [])[0];
-    if (!table) throw new Error('No table found on the opening hours page');
+    const table = findTable(html);
     return (table.match(/<tr[\s\S]*?<\/tr>/gi) || [])
         .map(row => (row.match(/<td[^>]*>[\s\S]*?<\/td>/gi) || []))
         .filter(cells => cells.length >= 3)
@@ -163,6 +186,13 @@ async function main() {
         .filter(s => s.data.mainEntity && s.data.mainEntity.url);
     const byUrl = new Map(spaces.map(s => [normUrl(s.data.mainEntity.url), s]));
 
+    // Opening hours waiting in the crontab, which take precedence
+    const getField = (obj, field) => field.split('.').reduce((o, k) => (o === undefined || o === null) ? undefined : o[k], obj);
+    const pending = JSON.parse(fs.readFileSync(CRONTAB, 'utf8')).jobs
+        .flatMap(job => (job.updates || []).map(u => ({ date: job.date, ...u })))
+        .filter(u => u.field === 'mainEntity.openingHoursSpecification' || (u.fields || []).includes('mainEntity.openingHoursSpecification'));
+    const scheduled = space => pending.filter(u => getField(space.data, u.match) == u.term).map(u => u.date);
+
     const problems = [];
     const matched  = new Set();
     let changed = 0;
@@ -174,6 +204,11 @@ async function main() {
             continue;
         }
         matched.add(space.filename);
+        const dates = scheduled(space);
+        if (dates.length) {
+            console.log(`Note: ${space.filename} has opening hours in the crontab (${dates.join(', ')}), so it was left unchanged`);
+            continue;
+        }
         if (!/^open\b/i.test(row.status)) {
             problems.push(`${row.name}: service update is "${row.status}", so ${space.filename} was left unchanged`);
             continue;
