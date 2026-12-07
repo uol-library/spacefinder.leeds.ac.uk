@@ -1,0 +1,156 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "creativeWorkStatus": "Published",
+    "mainEntity": {
+        "@type": "CivicStructure",
+        "identifier": [
+            {
+                "@type": "PropertyValue",
+                "propertyID": "slug",
+                "value": "electronic-and-electrical-engineering"
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "osm",
+                "value": "way/242051610"
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "uprn",
+                "value": "72751811"
+            }
+        ],
+        "name": "Electronic and Electrical Engineering",
+        "description": "Engineering Building<br>Woodhouse Lane<br>University Precinct<br>University of Leeds<br>Leeds<br>LS2 9JT<br><br><a href=\"https://eps.leeds.ac.uk/electronic-engineering\">Visit the School of Electronic and Electrical Engineering website</a><br><br>Phone: <a href=\"01133432000\">0113 343 2000</a><br><br><strong>Term time opening hours</strong><br>Monday to Friday - 8.00am to 6.00pm<br><br><strong>Vacation opening hours</strong><br>Monday to Friday - 8.00am to 5.00pm<br><br> View <a href=\"https://www.accessable.co.uk/university-of-leeds/access-guides/school-of-electric-and-electrical-engineering\"> disabled access information for the School of Electronic and Electrical Engineering </a>on the AccessAble website",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "University of Leeds",
+            "addressRegion": "Leeds, West Yorkshire",
+            "streetAddress": "",
+            "postalCode": "LS2 9JT"
+        },
+        "latitude": 53.8094355,
+        "longitude": -1.5549306,
+        "geo": {
+            "@type": "GeoShape",
+            "polygon": [
+                "53.8095611 -1.555007 53.8094922 -1.5551474 53.8094601 -1.5552129 53.8094213 -1.5552923 53.8092974 -1.5555456 53.8092745 -1.5555089 53.8092123 -1.5554093 53.8092461 -1.5553382 53.8093404 -1.5551401 53.8092338 -1.5549659 53.809338 -1.5547641 53.8093173 -1.554734 53.8092905 -1.5546913 53.8093641 -1.5545499 53.8094202 -1.5546264 53.8094849 -1.5544967 53.8094238 -1.5543905 53.809431 -1.5543761 53.8094691 -1.5544392 53.8094861 -1.5544699 53.8094931 -1.5544825 53.8095072 -1.5544569 53.8096097 -1.5546301 53.8096351 -1.5546056 53.809664 -1.5546554 53.8097014 -1.5547346 53.8096471 -1.5548455 53.8096265 -1.5548898 53.8095611 -1.555007"
+            ]
+        },
+        "sameAs": [
+            "https://www.openstreetmap.org/way/242051610",
+            "https://www.leeds.ac.uk/campusmap?location=17412"
+        ],
+        "additionalProperty": [
+            {
+                "@type": "PropertyValue",
+                "propertyID": "building:levels",
+                "name": "Levels",
+                "value": 5
+            },
+            {
+                "@type": "PropertyValue",
+                "propertyID": "accessable",
+                "name": "AccessAble access guide",
+                "value": "https://www.accessable.co.uk/university-of-leeds/access-guides/school-of-electric-and-electrical-engineering"
+            }
+        ],
+        "amenityFeature": [
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "Entrances mapped",
+                "alternateName": "entrances",
+                "value": true
+            },
+            {
+                "@type": "LocationFeatureSpecification",
+                "name": "AccessAble access guide",
+                "alternateName": "accessable",
+                "value": true
+            }
+        ],
+        "containsPlace": [
+            {
+                "@type": "Place",
+                "additionalType": "https://wiki.openstreetmap.org/wiki/Key:entrance",
+                "name": "Main entrance",
+                "identifier": {
+                    "@type": "PropertyValue",
+                    "propertyID": "osm",
+                    "value": "node/1619094082"
+                },
+                "latitude": 53.8096351,
+                "longitude": -1.5546056,
+                "amenityFeature": [
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "Entrance type",
+                        "alternateName": "entrance",
+                        "value": "main"
+                    }
+                ]
+            },
+            {
+                "@type": "Place",
+                "additionalType": "https://wiki.openstreetmap.org/wiki/Key:entrance",
+                "name": "Entrance",
+                "identifier": {
+                    "@type": "PropertyValue",
+                    "propertyID": "osm",
+                    "value": "node/2496107867"
+                },
+                "latitude": 53.809664,
+                "longitude": -1.5546554,
+                "amenityFeature": [
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "Entrance type",
+                        "alternateName": "entrance",
+                        "value": "yes"
+                    }
+                ]
+            },
+            {
+                "@type": "Place",
+                "additionalType": "https://wiki.openstreetmap.org/wiki/Key:entrance",
+                "name": "Entrance",
+                "identifier": {
+                    "@type": "PropertyValue",
+                    "propertyID": "osm",
+                    "value": "node/9347161672"
+                },
+                "latitude": 53.8094691,
+                "longitude": -1.5544392,
+                "amenityFeature": [
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "Entrance type",
+                        "alternateName": "entrance",
+                        "value": "yes"
+                    }
+                ]
+            },
+            {
+                "@type": "Place",
+                "additionalType": "https://wiki.openstreetmap.org/wiki/Key:entrance",
+                "name": "Entrance",
+                "identifier": {
+                    "@type": "PropertyValue",
+                    "propertyID": "osm",
+                    "value": "node/14426616812"
+                },
+                "latitude": 53.8093173,
+                "longitude": -1.554734,
+                "amenityFeature": [
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "Entrance type",
+                        "alternateName": "entrance",
+                        "value": "yes"
+                    }
+                ]
+            }
+        ]
+    }
+}
