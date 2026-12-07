@@ -164,9 +164,18 @@ Sessions on 27 and 28 October, on the theme's `develop` branch.
   - Assumptions: the Caffè Neros close over Christmas, the Refectory's
     weekend hours on 9–10 January are 10am–2pm, and Parkinson Court is open
     on Wednesday 23 December.
-- **Branches:** main and develop are pushed in both repositories: at
-  `b37cef2` in the theme and `5a9b26f` in the site. The site's workflows are still off, so the dev site wasn't
-  rebuilt. The sites are to be built by hand and deployed on 8 December.
+- **Branches and builds:**
+  - main and develop are pushed in both repositories: at `b37cef2` in the
+    theme and `cf55bee` in the site.
+  - The site's workflows are still off, so the sites were built by hand
+    with `_scripts/build-branch.sh --package --force`. That made
+    `_builds/spacefinder-build-20261207-2337-cf55bee.tar.gz` (live, 3 MB)
+    and `_builds/spacefinder-build-dev-20261207-2337-cf55bee.tar.gz` (dev,
+    19 MB; it has the art trail, buildings and campus map too).
+  - The `build` and `build-dev` branches are pushed. `build` is new on
+    GitHub.
+  - The packages are to be deployed on 8 December. Not this morning's
+    package (`84f06c7`), which has the early winter hours.
 
 ## Still to do
 
