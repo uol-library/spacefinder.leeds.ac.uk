@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/michael-sadler-foyer.jpg",
+            "description": "Social space to the rear of the Rupert Beckett Lecture Theatre in the Michael Sadler building"
         },
         "address": {
             "@type": "PostalAddress",

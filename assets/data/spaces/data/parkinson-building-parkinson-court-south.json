@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/parkinson-court-south.jpg",
+            "description": "Seating area in the wings of the Parkinson Court (South)"
         },
         "address": {
             "@type": "PostalAddress",
