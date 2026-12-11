@@ -638,8 +638,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.80745464,
-                "longitude": -1.553855264
+                "latitude": 53.80754781,
+                "longitude": -1.5539781
             },
             "contactPoint": [
                 {
@@ -662,26 +662,8 @@
                 },
                 {
                     "@type": "LocationFeatureSpecification",
-                    "name": "Natural daylight",
-                    "alternateName": "daylight",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Attractive views out of the window",
-                    "alternateName": "views",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
                     "name": "Phone signal",
                     "alternateName": "signal",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Outdoor seating",
-                    "alternateName": "outdoor_seating",
                     "value": true
                 },
                 {
@@ -694,12 +676,6 @@
                     "@type": "LocationFeatureSpecification",
                     "name": "Close to refreshments",
                     "alternateName": "refreshments",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Computers",
-                    "alternateName": "computers",
                     "value": true
                 },
                 {
@@ -1621,6 +1597,179 @@
         "@type": "Article",
         "creativeWorkStatus": "Published",
         "mainEntity": {
+            "@type": "Place",
+            "additionalType": "General Seating Area",
+            "identifier": 104,
+            "name": "Baines Wing Social Space",
+            "description": "A small relaxed lounge opposite the Baines Wing Café designed with School of Healthcare students to provide a relaxing sanctuary away from the hustle and bustle of University life.",
+            "alternateName": "baines-wing-social-space",
+            "url": "",
+            "sameAs": "https://www.leeds.ac.uk/campusmap?location=17343",
+            "publicAccess": false,
+            "telephone": "tel:+441133437200",
+            "email": "",
+            "image": {
+                "@type": "ImageObject",
+                "contentUrl": "/assets/data/spaces/images/baines-wing-social-space.jpg",
+                "description": "The student lounge on the Ground floor of the Baines Wing"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "University of Leeds",
+                "addressRegion": "Leeds, West Yorkshire",
+                "postalCode": "LS2 9JT",
+                "streetAddress": "Ground floor, Baines Wing"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 53.80745464,
+                "longitude": -1.553855264
+            },
+            "amenityFeature": [
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Food &amp; drink allowed",
+                    "alternateName": "food_drink",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Phone signal",
+                    "alternateName": "signal",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets nearby",
+                    "alternateName": "toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Close to refreshments",
+                    "alternateName": "refreshments",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Plug Sockets",
+                    "alternateName": "sockets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Wheelchair accessible",
+                    "alternateName": "wheelchair_accessible",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bike racks",
+                    "alternateName": "bike_racks",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Gender neutral toilets",
+                    "alternateName": "gender_neutral_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Background chatter",
+                    "alternateName": "backgroundchatter",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Where others are working",
+                    "alternateName": "close",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "With friends",
+                    "alternateName": "friends",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "On a group project",
+                    "alternateName": "group",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Relaxed",
+                    "alternateName": "relaxed",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Social",
+                    "alternateName": "social",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Friendly",
+                    "alternateName": "friendly",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Modern",
+                    "alternateName": "modern",
+                    "value": true
+                }
+            ],
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Monday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Tuesday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Wednesday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Thursday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Friday",
+                    "opens": "09:00:00",
+                    "closes": "17:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Saturday"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Sunday"
+                }
+            ]
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "creativeWorkStatus": "Published",
+        "mainEntity": {
             "@type": "CollegeOrUniversity",
             "additionalType": "General Seating Area",
             "identifier": 31,
@@ -1634,8 +1783,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/michael-sadler-foyer.jpg",
+                "description": "Social space to the rear of the Rupert Beckett Lecture Theatre in the Michael Sadler building"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -4560,8 +4709,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/chaston-chapman-lounge.jpg",
+                "description": "View from the entrance to the Chaston Chapman Lounge in the Chemistry building."
             },
             "address": {
                 "@type": "PostalAddress",
@@ -4572,8 +4721,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.808536389199546,
-                "longitude": -1.5533030311932319
+                "latitude": 53.80869735378847,
+                "longitude": -1.55347594940525
             },
             "amenityFeature": [
                 {
@@ -4626,8 +4775,8 @@
                 },
                 {
                     "@type": "LocationFeatureSpecification",
-                    "name": "Animated discussion",
-                    "alternateName": "animateddiscussion",
+                    "name": "Background chatter",
+                    "alternateName": "backgroundchatter",
                     "value": true
                 },
                 {
@@ -7677,8 +7826,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/electrical-engineering-foyer.jpg",
+                "description": "Tables and seating in the ground floor foyer of the Electronic and Electrical Engineering building"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -11679,6 +11828,167 @@
         "mainEntity": {
             "@type": "CollegeOrUniversity",
             "additionalType": "General Seating Area",
+            "identifier": 103,
+            "name": "L. C. Miall Social Space",
+            "description": "The L.C. Miall Social Space is a student lounge and drop-in hub on Level 7 (Room 7.02) of the L.C. Miall Building (Faculty of Biological Sciences). It is a relaxed space for students to take a break, socialise and work together. The space has a mixture of seating including sofas, armchairs and tables with chairs. There are also plug sockets and natural daylight.",
+            "alternateName": "lcmiall-social-space",
+            "url": "",
+            "sameAs": "https://www.leeds.ac.uk/campusmap?location=17438",
+            "publicAccess": false,
+            "telephone": "",
+            "email": "",
+            "image": {
+                "@type": "ImageObject",
+                "contentUrl": "/assets/data/spaces/images/lcmiall-social-space.jpg",
+                "description": "General seating area on Level 7 of the L.C. Miall Building"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "University of Leeds",
+                "addressRegion": "Leeds, West Yorkshire",
+                "postalCode": "LS2 9JT",
+                "streetAddress": "Level 7, L.C. Miall Building"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 53.80398028228227,
+                "longitude": -1.5548381002198637
+            },
+            "amenityFeature": [
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Natural daylight",
+                    "alternateName": "daylight",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Plug Sockets",
+                    "alternateName": "sockets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Phone signal",
+                    "alternateName": "signal",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets nearby",
+                    "alternateName": "toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Close to a place to take a break",
+                    "alternateName": "break",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bike racks",
+                    "alternateName": "bike_racks",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Gender neutral toilets",
+                    "alternateName": "gender_neutral_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Wheelchair accessible",
+                    "alternateName": "wheelchair_accessible",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets accessible to disabled people",
+                    "alternateName": "accessible_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Background chatter",
+                    "alternateName": "backgroundchatter",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Where others are working",
+                    "alternateName": "close",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Relaxed",
+                    "alternateName": "relaxed",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Social",
+                    "alternateName": "social",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Friendly",
+                    "alternateName": "friendly",
+                    "value": true
+                }
+            ],
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Monday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Tuesday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Wednesday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Thursday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Friday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Saturday"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Sunday"
+                }
+            ]
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "creativeWorkStatus": "Published",
+        "mainEntity": {
+            "@type": "CollegeOrUniversity",
+            "additionalType": "General Seating Area",
             "identifier": 32,
             "name": "Leeds University Union - Foyer",
             "description": "Busy study place for people that like working alongside others. Couches with big tables can be used for comfortable group working in a nice environment. Extra couches on the side for anybody wanting to read or take a break.",
@@ -12078,8 +12388,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/school-of-law-lounge.jpg",
+                "description": "Common area near the entrance of the Liberty building"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -15749,8 +16059,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/cluster-parkinson-b25.jpg",
+                "description": "Rows of computer desks in the Parkinson B.25 cluster"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -16089,8 +16399,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/cluster-woolhouse-b32.jpg",
+                "description": "Computer desks in the Woolhouse cluster (B.32) in the Parkinson Building basement"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -16274,8 +16584,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/parkinson-court-south.jpg",
+                "description": "Seating area in the wings of the Parkinson Court (South)"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -17493,6 +17803,334 @@
                     "@type": "LocationFeatureSpecification",
                     "name": "Disciplined",
                     "alternateName": "disciplined",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Social",
+                    "alternateName": "social",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Friendly",
+                    "alternateName": "friendly",
+                    "value": true
+                }
+            ],
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Monday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Tuesday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Wednesday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Thursday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Friday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Saturday"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Sunday"
+                }
+            ]
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "creativeWorkStatus": "Published",
+        "mainEntity": {
+            "@type": "CollegeOrUniversity",
+            "additionalType": "General Seating Area",
+            "identifier": 101,
+            "name": "Social Sciences Building - Level 12",
+            "description": "Quiet student study area with a mixture of desks, chairs and comfortable seating.",
+            "alternateName": "social-sciences-building-level-12",
+            "url": "",
+            "sameAs": "https://www.leeds.ac.uk/campusmap?location=24623",
+            "publicAccess": false,
+            "telephone": "",
+            "email": "",
+            "image": {
+                "@type": "ImageObject",
+                "contentUrl": "/assets/data/spaces/images/ssp-social-space-level-12-1.jpg",
+                "description": "General seating area on Level 12 of the Social Sciences Building"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "University of Leeds",
+                "addressRegion": "Leeds, West Yorkshire",
+                "postalCode": "LS2 9JT",
+                "streetAddress": "Level 12, Social Sciences building"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 53.80666053845379,
+                "longitude": -1.554275247678317
+            },
+            "amenityFeature": [
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Natural daylight",
+                    "alternateName": "daylight",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Plug Sockets",
+                    "alternateName": "sockets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Phone signal",
+                    "alternateName": "signal",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Printers and copiers",
+                    "alternateName": "printers_copiers",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets nearby",
+                    "alternateName": "toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Close to a place to take a break",
+                    "alternateName": "break",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bike racks",
+                    "alternateName": "bike_racks",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Gender neutral toilets",
+                    "alternateName": "gender_neutral_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Wheelchair accessible",
+                    "alternateName": "wheelchair_accessible",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets accessible to disabled people",
+                    "alternateName": "accessible_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Whispers",
+                    "alternateName": "whispers",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Where others are working",
+                    "alternateName": "close",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Relaxed",
+                    "alternateName": "relaxed",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Social",
+                    "alternateName": "social",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Friendly",
+                    "alternateName": "friendly",
+                    "value": true
+                }
+            ],
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Monday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Tuesday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Wednesday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Thursday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Friday",
+                    "opens": "09:00:00",
+                    "closes": "18:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Saturday"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Sunday"
+                }
+            ]
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "creativeWorkStatus": "Published",
+        "mainEntity": {
+            "@type": "CollegeOrUniversity",
+            "additionalType": "General Seating Area",
+            "identifier": 102,
+            "name": "Social Sciences Building - Level 13",
+            "description": "Quiet student study area with a mixture of desks, chairs and comfortable seating.",
+            "alternateName": "social-sciences-building-level-13",
+            "url": "",
+            "sameAs": "https://www.leeds.ac.uk/campusmap?location=24623",
+            "publicAccess": false,
+            "telephone": "",
+            "email": "",
+            "image": {
+                "@type": "ImageObject",
+                "contentUrl": "/assets/data/spaces/images/ssp-social-space-level-13-1.jpg",
+                "description": "General seating area on Level 13 of the Social Sciences Building"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "University of Leeds",
+                "addressRegion": "Leeds, West Yorkshire",
+                "postalCode": "LS2 9JT",
+                "streetAddress": "Level 13, Social Sciences building"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 53.80665103519556,
+                "longitude": -1.554433498000573
+            },
+            "amenityFeature": [
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Natural daylight",
+                    "alternateName": "daylight",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Plug Sockets",
+                    "alternateName": "sockets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Phone signal",
+                    "alternateName": "signal",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets nearby",
+                    "alternateName": "toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Close to a place to take a break",
+                    "alternateName": "break",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bike racks",
+                    "alternateName": "bike_racks",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Gender neutral toilets",
+                    "alternateName": "gender_neutral_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Wheelchair accessible",
+                    "alternateName": "wheelchair_accessible",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets accessible to disabled people",
+                    "alternateName": "accessible_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Whispers",
+                    "alternateName": "whispers",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Where others are working",
+                    "alternateName": "close",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Relaxed",
+                    "alternateName": "relaxed",
                     "value": true
                 },
                 {

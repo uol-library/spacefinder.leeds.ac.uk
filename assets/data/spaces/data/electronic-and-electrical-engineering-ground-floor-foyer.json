@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/electrical-engineering-foyer.jpg",
+            "description": "Tables and seating in the ground floor foyer of the Electronic and Electrical Engineering building"
         },
         "address": {
             "@type": "PostalAddress",

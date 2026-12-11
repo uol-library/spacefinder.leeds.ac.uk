@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/school-of-law-lounge.jpg",
+            "description": "Common area near the entrance of the Liberty building"
         },
         "address": {
             "@type": "PostalAddress",

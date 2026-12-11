@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/cluster-woolhouse-b32.jpg",
+            "description": "Computer desks in the Woolhouse cluster (B.32) in the Parkinson Building basement"
         },
         "address": {
             "@type": "PostalAddress",

@@ -1,16 +1,16 @@
 {
     "@context": "https://schema.org",
     "@type": "Article",
-    "creativeWorkStatus": "Draft",
+    "creativeWorkStatus": "Published",
     "mainEntity": {
         "@type": "CollegeOrUniversity",
         "additionalType": "General Seating Area",
         "identifier": 101,
         "name": "Social Sciences Building - Level 12",
-        "description": "Quiet student study area with a mixture of desks, chairs and comfortable seating. 30 seat capacity.",
+        "description": "Quiet student study area with a mixture of desks, chairs and comfortable seating.",
         "alternateName": "social-sciences-building-level-12",
         "url": "",
-        "sameAs": "https://www.leeds.ac.uk/campusmap?location=17547",
+        "sameAs": "https://www.leeds.ac.uk/campusmap?location=24623",
         "publicAccess": false,
         "telephone": "",
         "email": "",
@@ -28,20 +28,14 @@
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 53.80665,
-            "longitude": -1.554457453
+            "latitude": 53.80666053845379,
+            "longitude": -1.554275247678317
         },
         "amenityFeature": [
             {
                 "@type": "LocationFeatureSpecification",
                 "name": "Natural daylight",
                 "alternateName": "daylight",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Computers",
-                "alternateName": "computers",
                 "value": true
             },
             {
@@ -60,24 +54,6 @@
                 "@type": "LocationFeatureSpecification",
                 "name": "Printers and copiers",
                 "alternateName": "printers_copiers",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Whiteboards",
-                "alternateName": "whiteboards",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Projector",
-                "alternateName": "projector",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Outdoor seating",
-                "alternateName": "outdoor_seating",
                 "value": true
             },
             {
@@ -118,20 +94,20 @@
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Strictly silent",
-                "alternateName": "strictlysilent",
+                "name": "Whispers",
+                "alternateName": "whispers",
                 "value": true
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Alone, in private",
-                "alternateName": "private",
+                "name": "Where others are working",
+                "alternateName": "close",
                 "value": true
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Disciplined",
-                "alternateName": "disciplined",
+                "name": "Relaxed",
+                "alternateName": "relaxed",
                 "value": true
             },
             {

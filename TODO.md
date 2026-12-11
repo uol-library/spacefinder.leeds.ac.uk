@@ -131,11 +131,25 @@ working.
 
 - **IT clusters survey:** check each cluster in person with the
   [IT Cluster Survey](https://claude.ai/artifact/2Mz9F7Td7Uc6WaEFtmBEpg)
-  page, then update the space files from the findings. Waiting on IT to
-  fix the Cohen B, Psychology 1.45 and Laidlaw links on their clusters page,
-  and to say whether Chemistry 1.44/1.44a, Textiles G.33, Tim de Dombal and
-  Worsley 8.038/8.039 are bookable (they're in the timetable but marked as
-  not bookable).
+  page in January, when campus is quieter, then update the space files
+  from the findings. Photos of Parkinson B.25 and Woolhouse B.32 were taken
+  on 9 December and are on the site; the rest of the Photos tab is still to
+  do.
+- **IT clusters page:** IT fixed the Psychology 1.45 and Laidlaw links by
+  11 December. Still waiting on them (they'll check "when they can find the
+  spreadsheet") to fix the Cohen B link, which goes to an internal
+  ServiceNow admin URL instead of
+  `#/space/chemistry-and-chemistry-west-block-140-cohen`, and to say whether
+  Chemistry 1.44/1.44a, Textiles G.33, Tim de Dombal and Worsley
+  8.038/8.039 are bookable (they're in the timetable but marked as not
+  bookable).
+- **Opening hours to check on campus:** Social Sciences Building levels 12
+  and 13 and the L.C. Miall Social Space were published on 11 December with
+  the best hours known for now (Mon–Fri 9:00–18:00). The Baines Wing Social Space uses
+  the Baines Wing seminar room hours (Mon–Thu 9:00–21:30, Fri 9:00–17:00),
+  which may not be the lounge's own hours.
+- **Seat counts:** Parkinson B.25 says 15 seats, but the IT page lists 33
+  PCs; Woolhouse B.32 says 57 seats, and the IT page lists 90 PCs.
 - **Content Security Policy** (after the release):
   1. Theme: add `"integrity"` hashes for the CDN modules in the import map
      (Leaflet, Leaflet.fullscreen, the locate control and a11y-dialog,

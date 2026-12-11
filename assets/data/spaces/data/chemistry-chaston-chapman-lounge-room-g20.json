@@ -17,7 +17,7 @@
         "image": {
             "@type": "ImageObject",
             "contentUrl": "/assets/data/spaces/images/chaston-chapman-lounge.jpg",
-            "description": ""
+            "description": "View from the entrance to the Chaston Chapman Lounge in the Chemistry building."
         },
         "address": {
             "@type": "PostalAddress",
@@ -28,8 +28,8 @@
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 53.808536389199546,
-            "longitude": -1.5533030311932319
+            "latitude": 53.80869735378847,
+            "longitude": -1.55347594940525
         },
         "amenityFeature": [
             {
@@ -82,8 +82,8 @@
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Animated discussion",
-                "alternateName": "animateddiscussion",
+                "name": "Background chatter",
+                "alternateName": "backgroundchatter",
                 "value": true
             },
             {

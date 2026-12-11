@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/cluster-parkinson-b25.jpg",
+            "description": "Rows of computer desks in the Parkinson B.25 cluster"
         },
         "address": {
             "@type": "PostalAddress",

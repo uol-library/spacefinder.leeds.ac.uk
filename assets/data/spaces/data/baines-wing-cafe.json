@@ -28,8 +28,8 @@
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 53.80745464,
-            "longitude": -1.553855264
+            "latitude": 53.80754781,
+            "longitude": -1.5539781
         },
         "contactPoint": [
             {
@@ -52,26 +52,8 @@
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Natural daylight",
-                "alternateName": "daylight",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Attractive views out of the window",
-                "alternateName": "views",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
                 "name": "Phone signal",
                 "alternateName": "signal",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Outdoor seating",
-                "alternateName": "outdoor_seating",
                 "value": true
             },
             {
@@ -84,12 +66,6 @@
                 "@type": "LocationFeatureSpecification",
                 "name": "Close to refreshments",
                 "alternateName": "refreshments",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Computers",
-                "alternateName": "computers",
                 "value": true
             },
             {
