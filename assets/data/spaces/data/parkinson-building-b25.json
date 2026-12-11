@@ -28,8 +28,8 @@
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 53.807741261294176,
-            "longitude": -1.552668530103729
+            "latitude": 53.807649,
+            "longitude": -1.552589
         },
         "amenityFeature": [
             {

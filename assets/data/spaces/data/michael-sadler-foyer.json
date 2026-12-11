@@ -6,9 +6,9 @@
         "@type": "CollegeOrUniversity",
         "additionalType": "General Seating Area",
         "identifier": 31,
-        "name": "Michael Sadler Building - Behind Rupert Beckett Lecture Theatre",
-        "description": "Colourful study area with desks and access to clusters. Relaxed space for studying individually or with a group.",
-        "alternateName": "behind-rupert-beckett-lecture-theatre",
+        "name": "Michael Sadler Building Foyer",
+        "description": "Colourful study area with tables, chairs and soft seating. Food and drink vending machines. Relaxed space for studying individually or with a group.",
+        "alternateName": "michael-sadler-foyer",
         "url": "",
         "sameAs": "https://www.leeds.ac.uk/campusmap?location=17512",
         "publicAccess": true,
@@ -28,8 +28,8 @@
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 53.80692643282325,
-            "longitude": -1.5534262541025172
+            "latitude": 53.806973,
+            "longitude": -1.553458
         },
         "amenityFeature": [
             {
@@ -42,12 +42,6 @@
                 "@type": "LocationFeatureSpecification",
                 "name": "Natural daylight",
                 "alternateName": "daylight",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Computers",
-                "alternateName": "computers",
                 "value": true
             },
             {
@@ -82,12 +76,6 @@
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Wheelchair accessible",
-                "alternateName": "wheelchair_accessible",
-                "value": true
-            },
-            {
-                "@type": "LocationFeatureSpecification",
                 "name": "Parking for blue badge holders",
                 "alternateName": "blue_badge_parking",
                 "value": true
@@ -100,8 +88,8 @@
             },
             {
                 "@type": "LocationFeatureSpecification",
-                "name": "Whispers",
-                "alternateName": "whispers",
+                "name": "Background chatter",
+                "alternateName": "backgroundchatter",
                 "value": true
             },
             {

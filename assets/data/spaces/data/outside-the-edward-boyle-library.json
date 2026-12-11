@@ -16,8 +16,8 @@
         "email": "",
         "image": {
             "@type": "ImageObject",
-            "contentUrl": "",
-            "description": ""
+            "contentUrl": "/assets/data/spaces/images/outside-the-edward-boyle-library.jpg",
+            "description": "Outdoor seating area outside the Edward Boyle Library"
         },
         "address": {
             "@type": "PostalAddress",

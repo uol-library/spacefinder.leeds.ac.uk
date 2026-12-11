@@ -638,8 +638,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.80754781,
-                "longitude": -1.5539781
+                "latitude": 53.8075449,
+                "longitude": -1.5540361
             },
             "contactPoint": [
                 {
@@ -1770,199 +1770,6 @@
         "@type": "Article",
         "creativeWorkStatus": "Published",
         "mainEntity": {
-            "@type": "CollegeOrUniversity",
-            "additionalType": "General Seating Area",
-            "identifier": 31,
-            "name": "Michael Sadler Building - Behind Rupert Beckett Lecture Theatre",
-            "description": "Colourful study area with desks and access to clusters. Relaxed space for studying individually or with a group.",
-            "alternateName": "behind-rupert-beckett-lecture-theatre",
-            "url": "",
-            "sameAs": "https://www.leeds.ac.uk/campusmap?location=17512",
-            "publicAccess": true,
-            "telephone": "tel:+441133435555",
-            "email": "",
-            "image": {
-                "@type": "ImageObject",
-                "contentUrl": "/assets/data/spaces/images/michael-sadler-foyer.jpg",
-                "description": "Social space to the rear of the Rupert Beckett Lecture Theatre in the Michael Sadler building"
-            },
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "University of Leeds",
-                "addressRegion": "Leeds, West Yorkshire",
-                "postalCode": "LS2 9JT",
-                "streetAddress": "Ground floor, Michael Sadler Building"
-            },
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 53.80692643282325,
-                "longitude": -1.5534262541025172
-            },
-            "amenityFeature": [
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Food &amp; drink allowed",
-                    "alternateName": "food_drink",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Natural daylight",
-                    "alternateName": "daylight",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Computers",
-                    "alternateName": "computers",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Phone signal",
-                    "alternateName": "signal",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Toilets nearby",
-                    "alternateName": "toilets",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Close to a place to take a break",
-                    "alternateName": "break",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Bike racks",
-                    "alternateName": "bike_racks",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Gender neutral toilets",
-                    "alternateName": "gender_neutral_toilets",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Wheelchair accessible",
-                    "alternateName": "wheelchair_accessible",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Parking for blue badge holders",
-                    "alternateName": "blue_badge_parking",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Toilets accessible to disabled people",
-                    "alternateName": "accessible_toilets",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Whispers",
-                    "alternateName": "whispers",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Alone, in private",
-                    "alternateName": "private",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "On a group project",
-                    "alternateName": "group",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Relaxed",
-                    "alternateName": "relaxed",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Historic",
-                    "alternateName": "historic",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Cosy",
-                    "alternateName": "cosy",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Social",
-                    "alternateName": "social",
-                    "value": true
-                },
-                {
-                    "@type": "LocationFeatureSpecification",
-                    "name": "Friendly",
-                    "alternateName": "friendly",
-                    "value": true
-                }
-            ],
-            "openingHoursSpecification": [
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Monday",
-                    "opens": "09:00:00",
-                    "closes": "21:30:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Tuesday",
-                    "opens": "09:00:00",
-                    "closes": "21:30:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Wednesday",
-                    "opens": "09:00:00",
-                    "closes": "21:30:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Thursday",
-                    "opens": "09:00:00",
-                    "closes": "21:30:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Friday",
-                    "opens": "09:00:00",
-                    "closes": "17:00:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Saturday",
-                    "opens": "12:00:00",
-                    "closes": "16:00:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Sunday"
-                }
-            ]
-        }
-    },
-    {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "creativeWorkStatus": "Published",
-        "mainEntity": {
             "@type": "Library",
             "additionalType": "Library",
             "identifier": 83,
@@ -2938,8 +2745,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.8079452,
-                "longitude": -1.5606943
+                "latitude": 53.8078832,
+                "longitude": -1.5604582
             },
             "contactPoint": [
                 {
@@ -3159,8 +2966,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.80702057118846,
-                "longitude": -1.5517480995156712
+                "latitude": 53.80703,
+                "longitude": -1.5517874
             },
             "contactPoint": [
                 {
@@ -3378,8 +3185,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.8049273,
-                "longitude": -1.5543964
+                "latitude": 53.8048031,
+                "longitude": -1.5545284
             },
             "contactPoint": [
                 {
@@ -5449,8 +5256,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.808126986172226,
-                "longitude": -1.5526256147622044
+                "latitude": 53.8080686,
+                "longitude": -1.5526773
             },
             "contactPoint": [
                 {
@@ -6416,8 +6223,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.80605751185165,
-                "longitude": -1.5546372444373286
+                "latitude": 53.8060819,
+                "longitude": -1.5545065
             },
             "contactPoint": [
                 {
@@ -15285,6 +15092,187 @@
         "creativeWorkStatus": "Published",
         "mainEntity": {
             "@type": "CollegeOrUniversity",
+            "additionalType": "General Seating Area",
+            "identifier": 31,
+            "name": "Michael Sadler Building Foyer",
+            "description": "Colourful study area with tables, chairs and soft seating. Food and drink vending machines. Relaxed space for studying individually or with a group.",
+            "alternateName": "michael-sadler-foyer",
+            "url": "",
+            "sameAs": "https://www.leeds.ac.uk/campusmap?location=17512",
+            "publicAccess": true,
+            "telephone": "tel:+441133435555",
+            "email": "",
+            "image": {
+                "@type": "ImageObject",
+                "contentUrl": "/assets/data/spaces/images/michael-sadler-foyer.jpg",
+                "description": "Social space to the rear of the Rupert Beckett Lecture Theatre in the Michael Sadler building"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "University of Leeds",
+                "addressRegion": "Leeds, West Yorkshire",
+                "postalCode": "LS2 9JT",
+                "streetAddress": "Ground floor, Michael Sadler Building"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 53.806973,
+                "longitude": -1.553458
+            },
+            "amenityFeature": [
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Food &amp; drink allowed",
+                    "alternateName": "food_drink",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Natural daylight",
+                    "alternateName": "daylight",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Phone signal",
+                    "alternateName": "signal",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets nearby",
+                    "alternateName": "toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Close to a place to take a break",
+                    "alternateName": "break",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bike racks",
+                    "alternateName": "bike_racks",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Gender neutral toilets",
+                    "alternateName": "gender_neutral_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Parking for blue badge holders",
+                    "alternateName": "blue_badge_parking",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Toilets accessible to disabled people",
+                    "alternateName": "accessible_toilets",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Background chatter",
+                    "alternateName": "backgroundchatter",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Alone, in private",
+                    "alternateName": "private",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "On a group project",
+                    "alternateName": "group",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Relaxed",
+                    "alternateName": "relaxed",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Historic",
+                    "alternateName": "historic",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Cosy",
+                    "alternateName": "cosy",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Social",
+                    "alternateName": "social",
+                    "value": true
+                },
+                {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Friendly",
+                    "alternateName": "friendly",
+                    "value": true
+                }
+            ],
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Monday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Tuesday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Wednesday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Thursday",
+                    "opens": "09:00:00",
+                    "closes": "21:30:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Friday",
+                    "opens": "09:00:00",
+                    "closes": "17:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Saturday",
+                    "opens": "12:00:00",
+                    "closes": "16:00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "https://schema.org/Sunday"
+                }
+            ]
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "creativeWorkStatus": "Published",
+        "mainEntity": {
+            "@type": "CollegeOrUniversity",
             "additionalType": "Outdoor Seating Area",
             "identifier": 13,
             "name": "Outside the Edward Boyle Library Edit Room café",
@@ -15297,8 +15285,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/outside-the-edward-boyle-library.jpg",
+                "description": "Outdoor seating area outside the Edward Boyle Library"
             },
             "address": {
                 "@type": "PostalAddress",
@@ -16071,8 +16059,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.807741261294176,
-                "longitude": -1.552668530103729
+                "latitude": 53.807649,
+                "longitude": -1.552589
             },
             "amenityFeature": [
                 {
@@ -16238,8 +16226,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.80789891535809,
-                "longitude": -1.552668530103729
+                "latitude": 53.807566,
+                "longitude": -1.552589
             },
             "amenityFeature": [
                 {
@@ -16411,8 +16399,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.80806436246307,
-                "longitude": -1.552668530103729
+                "latitude": 53.807566,
+                "longitude": -1.552846
             },
             "amenityFeature": [
                 {
@@ -16596,8 +16584,8 @@
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 53.807639166530755,
-                "longitude": -1.552668530103729
+                "latitude": 53.807766,
+                "longitude": -1.552669
             },
             "additionalProperty": [
                 {

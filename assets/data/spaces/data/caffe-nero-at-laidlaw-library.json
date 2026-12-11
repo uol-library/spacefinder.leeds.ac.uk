@@ -28,8 +28,8 @@
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 53.80702057118846,
-            "longitude": -1.5517480995156712
+            "latitude": 53.8070300,
+            "longitude": -1.5517874
         },
         "contactPoint": [
             {
