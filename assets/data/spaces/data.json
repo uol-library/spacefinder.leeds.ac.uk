@@ -12000,8 +12000,8 @@
             "email": "",
             "image": {
                 "@type": "ImageObject",
-                "contentUrl": "",
-                "description": ""
+                "contentUrl": "/assets/data/spaces/images/luu-foyer.jpg",
+                "description": "Foyer of the Leeds University Union"
             },
             "address": {
                 "@type": "PostalAddress",
