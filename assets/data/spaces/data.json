@@ -170,32 +170,32 @@
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
-                    "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
-                    "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
-                    "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
-                    "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
-                    "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -754,33 +754,23 @@
             "openingHoursSpecification": [
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Monday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Monday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Tuesday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Tuesday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Wednesday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Wednesday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Thursday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Thursday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Friday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Friday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -2678,31 +2668,31 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -3114,31 +3104,31 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "20:00:00"
+                    "closes": "21:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "20:00:00"
+                    "closes": "21:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "20:00:00"
+                    "closes": "21:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "20:00:00"
+                    "closes": "21:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "18:00:00"
+                    "closes": "19:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -5428,19 +5418,19 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "closes": "17:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -6365,31 +6355,31 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:30:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -8342,31 +8332,31 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "17:00:00"
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -8549,33 +8539,23 @@
             "openingHoursSpecification": [
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Monday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Monday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Tuesday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Tuesday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Wednesday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Wednesday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Thursday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Thursday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Friday",
-                    "opens": "08:30:00",
-                    "closes": "15:00:00"
+                    "dayOfWeek": "https://schema.org/Friday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -8941,43 +8921,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -9168,43 +9148,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -9395,43 +9375,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -10261,43 +10241,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -10482,43 +10462,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -10703,43 +10683,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -10930,43 +10910,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -11163,43 +11143,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -11378,43 +11358,43 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Saturday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Sunday",
                     "opens": "10:00:00",
-                    "closes": "24:00:00"
+                    "closes": "20:00:00"
                 }
             ]
         }
@@ -12563,32 +12543,32 @@
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
-                    "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
-                    "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
-                    "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
-                    "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
-                    "opens": "08:30:00",
-                    "closes": "16:00:00"
+                    "opens": "08:00:00",
+                    "closes": "15:00:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -12777,33 +12757,23 @@
             "openingHoursSpecification": [
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Monday",
-                    "opens": "08:30:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Monday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Tuesday",
-                    "opens": "08:30:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Tuesday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Wednesday",
-                    "opens": "08:30:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Wednesday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Thursday",
-                    "opens": "08:30:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Thursday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Friday",
-                    "opens": "08:30:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Friday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
@@ -17401,43 +17371,39 @@
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Monday",
                     "opens": "08:00:00",
-                    "closes": "18:30:00"
+                    "closes": "14:30:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Tuesday",
                     "opens": "08:00:00",
-                    "closes": "18:30:00"
+                    "closes": "14:30:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Wednesday",
                     "opens": "08:00:00",
-                    "closes": "18:30:00"
+                    "closes": "14:30:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Thursday",
                     "opens": "08:00:00",
-                    "closes": "18:30:00"
+                    "closes": "14:30:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
                     "dayOfWeek": "https://schema.org/Friday",
                     "opens": "08:00:00",
-                    "closes": "18:30:00"
+                    "closes": "14:30:00"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Saturday",
-                    "opens": "10:00:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Saturday"
                 },
                 {
                     "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "https://schema.org/Sunday",
-                    "opens": "10:00:00",
-                    "closes": "14:00:00"
+                    "dayOfWeek": "https://schema.org/Sunday"
                 }
             ]
         }
