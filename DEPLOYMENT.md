@@ -574,11 +574,13 @@ stages:
     dependsOn: Build
     condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/develop'))
     jobs:
-      - deployment: Deploy
+      - deployment: DeploySite
         environment:
           name: library-web-dev
           resourceType: VirtualMachine
           tags: spacefinder
+        workspace:
+          clean: all            # empty the agent's work folder first (see the notes below)
         strategy:
           runOnce:
             deploy:
@@ -596,11 +598,13 @@ stages:
     dependsOn: Build
     condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
     jobs:
-      - deployment: Deploy
+      - deployment: DeploySite
         environment:
           name: library-web-prod      # approvals and branch control are set on the Environment
           resourceType: VirtualMachine
           tags: spacefinder
+        workspace:
+          clean: all            # empty the agent's work folder first (see the notes below)
         strategy:
           runOnce:
             deploy:
@@ -634,6 +638,11 @@ Notes on the pipeline:
 - **Several servers:** if an Environment has more than one server with the
   tag, the deploy runs on each in turn. `strategy: rolling` can control how
   many at once.
+- **`workspace: clean: all`:** the agent on a server keeps its work folder
+  between runs, and downloading the artifact only adds and replaces files.
+  Without cleaning, a page removed from the site would still be in the
+  folder from an earlier run, and `rsync --delete` would copy it back
+  instead of deleting it from the server.
 - **What's deployed where:** each Environment's **Deployments** tab lists
   every deployment, with the run, the commit and who approved it.
 
