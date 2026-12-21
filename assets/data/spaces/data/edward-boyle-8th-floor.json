@@ -237,32 +237,24 @@
             {
                 "@type": "OpeningHoursSpecification",
                 "dayOfWeek": "https://schema.org/Wednesday",
-                "opens": "00:00:00",
-                "closes": "24:00:00"
+                "opens": "24:00:00",
+                "closes": "12:00:00"
             },
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "https://schema.org/Thursday",
-                "opens": "00:00:00",
-                "closes": "24:00:00"
+                "dayOfWeek": "https://schema.org/Thursday"
             },
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "https://schema.org/Friday",
-                "opens": "00:00:00",
-                "closes": "24:00:00"
+                "dayOfWeek": "https://schema.org/Friday"
             },
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "https://schema.org/Saturday",
-                "opens": "00:00:00",
-                "closes": "24:00:00"
+                "dayOfWeek": "https://schema.org/Saturday"
             },
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "https://schema.org/Sunday",
-                "opens": "00:00:00",
-                "closes": "24:00:00"
+                "dayOfWeek": "https://schema.org/Sunday"
             }
         ]
     }

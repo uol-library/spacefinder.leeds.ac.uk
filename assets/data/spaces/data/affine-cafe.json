@@ -176,19 +176,15 @@
                 "@type": "OpeningHoursSpecification",
                 "dayOfWeek": "https://schema.org/Wednesday",
                 "opens": "08:00:00",
-                "closes": "17:00:00"
+                "closes": "15:00:00"
             },
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "https://schema.org/Thursday",
-                "opens": "08:00:00",
-                "closes": "17:00:00"
+                "dayOfWeek": "https://schema.org/Thursday"
             },
             {
                 "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "https://schema.org/Friday",
-                "opens": "08:00:00",
-                "closes": "17:00:00"
+                "dayOfWeek": "https://schema.org/Friday"
             },
             {
                 "@type": "OpeningHoursSpecification",
