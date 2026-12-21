@@ -154,9 +154,10 @@ no need to log in to the server. It needs the repository in Azure DevOps
   Azure DevOps project. It holds the server (as a "virtual machine
   resource"), the checks that must pass before a deploy (approvals, branch
   restrictions), and the history of what was deployed.
-- **Agent:** already installed on the production server and registered in
-  `library-web-prod`. The dev server doesn't have one yet (see
-  [The dev server](#the-dev-server)). It runs as a service, as `libadmin`, and only makes
+- **Agent:** installed on the production server, registered in
+  `library-web-prod`, and on the dev server, registered in
+  `library-web-dev` as `lib-sc-dev` (see [The dev server](#the-dev-server)).
+  It runs as a service, as `libadmin`, and only makes
   outbound HTTPS connections to Azure DevOps, so nothing needs to reach in
   to the server and the server needs no repository credentials.
 - **Deploy stage:** a deployment job targeting the Environment. It runs on
@@ -304,10 +305,11 @@ Notes on the pipeline:
 
 ### The dev server
 
-The pipeline above only deploys `main` to production. Once the dev server
-has its own agent (registered the same way, as `libadmin`, in a
-`library-web-dev` Environment with the tag `spacefinder`), `develop` can be
-deployed there too:
+The pipeline above only deploys `main` to production. The dev server has
+its own agent, `lib-sc-dev`, registered in `library-web-dev` and running as
+`libadmin` (registered on 21 December 2026), so `develop` can be deployed
+there too. Check the agent has the tag `spacefinder` in the Environment's
+**Resources** tab, then change the pipeline:
 
 - add `develop` to the trigger's `branches: include:`;
 - set the Jekyll config by branch, under `variables:`:
@@ -327,7 +329,7 @@ deployed there too:
 - in `library-web-dev`, add branch control for `refs/heads/develop`, usually
   with no approval, so `develop` deploys as soon as it's built.
 
-Until then, deploy `develop` to the dev server by hand.
+Until the pipeline has this stage, deploy `develop` to the dev server by hand.
 
 ### Rolling back a deployment
 
@@ -479,5 +481,8 @@ Notes:
       `main`
 - [ ] A test merge to `main` approved and deployed, and checked at
       <https://spacefinder.leeds.ac.uk/>
-- [ ] Later: an agent on the dev server, a `library-web-dev` Environment,
-      and a deploy stage for `develop` (see [The dev server](#the-dev-server))
+- [x] Agent on the dev server (`lib-sc-dev`), registered in
+      `library-web-dev`, running as `libadmin`
+- [ ] Dev agent tagged `spacefinder`; `library-web-dev` branch control
+      (`refs/heads/develop`); a deploy stage for `develop` (see
+      [The dev server](#the-dev-server))
