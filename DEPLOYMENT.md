@@ -154,10 +154,15 @@ no need to log in to the server. It needs the repository in Azure DevOps
   Azure DevOps project. It holds the server (as a "virtual machine
   resource"), the checks that must pass before a deploy (approvals, branch
   restrictions), and the history of what was deployed.
-- **Agent:** installed on the production server, registered in
-  `library-web-prod`, and on the dev server, registered in
-  `library-web-dev` as `lib-sc-dev` (see [The dev server](#the-dev-server)).
-  It runs as a service, as `libadmin`, and only makes
+- **Agents:** one on each server, both tagged `spacefinder` and
+  `resources`:
+
+  | Server | Environment | Agent |
+  | --- | --- | --- |
+  | production | `library-web-prod` | `lib-sc-prd` |
+  | dev | `library-web-dev` | `lib-sc-dev` |
+
+  Each runs as a service, as `libadmin`, and only makes
   outbound HTTPS connections to Azure DevOps, so nothing needs to reach in
   to the server and the server needs no repository credentials.
 - **Deploy stage:** a deployment job targeting the Environment. It runs on
@@ -174,7 +179,9 @@ Azure DevOps (`dev.azure.com`, `*.dev.azure.com`,
 `login.microsoftonline.com`, `*.vsassets.io`, `*.visualstudio.com` and
 `download.agent.dev.azure.com`).
 
-`libadmin` must be able to write to `/var/www/spacefinder`. The pipeline
+`libadmin` is a least-privileged account on both servers, with write
+access to `/var/www`, so it can deploy any site's DocumentRoot there and
+nothing else. The pipeline
 deploys with `rsync -a`, which doesn't copy ownership, so new files belong
 to `libadmin` and are world-readable with the default umask of 022. If the
 server uses a stricter umask, add `--chmod=D755,F644` to the rsync command.
@@ -182,8 +189,8 @@ server uses a stricter umask, add `--chmod=D755,F644` to the rsync command.
 If the agent ever needs registering again, open the Environment, choose
 **Add resource → Virtual machines → Linux**, and run the registration script
 it shows on the server, in `/opt/azagent`, with the service installed to run
-as `libadmin` (`sudo ./svc.sh install libadmin`). Give it the tag
-`spacefinder`.
+as `libadmin` (`sudo ./svc.sh install libadmin`). Give it the tags of the
+sites on that server (`spacefinder,resources`).
 
 ### Checks on the Environment
 
@@ -306,10 +313,9 @@ Notes on the pipeline:
 ### The dev server
 
 The pipeline above only deploys `main` to production. The dev server has
-its own agent, `lib-sc-dev`, registered in `library-web-dev` and running as
-`libadmin` (registered on 21 December 2026), so `develop` can be deployed
-there too. Check the agent has the tag `spacefinder` in the Environment's
-**Resources** tab, then change the pipeline:
+its own agent, `lib-sc-dev`, registered in `library-web-dev` on 21 December
+2026, running as `libadmin` and tagged `spacefinder` and `resources`, so
+`develop` can be deployed there too. Change the pipeline:
 
 - add `develop` to the trigger's `branches: include:`;
 - set the Jekyll config by branch, under `variables:`:
@@ -375,7 +381,7 @@ anyone who can change an allowed pipeline can run commands on the server as
 that user. Keep it contained:
 
 - the agent runs as `libadmin`, not root;
-- `libadmin` should be able to write only to the DocumentRoots it deploys;
+- `libadmin` is least-privileged, with write access to `/var/www` only;
 - if it must reload Apache, allow just that command in
   `/etc/sudoers.d/libadmin`
   (`libadmin ALL=(root) NOPASSWD: /usr/bin/systemctl reload apache2`);
@@ -468,11 +474,12 @@ Notes:
 
 ## Checklist for the pipeline
 
-- [x] Agent installed on the server in `/opt/azagent`, running as
-      `libadmin`, registered in `library-web-prod`
+- [x] Agent on the production server (`lib-sc-prd`), in `/opt/azagent`,
+      registered in `library-web-prod`, running as `libadmin`, tagged
+      `spacefinder` and `resources`
+- [x] `libadmin` can write to `/var/www` on both servers
 - [ ] Repository imported into Azure Repos
-- [ ] Agent tagged `spacefinder` and showing online; `rsync` installed;
-      `libadmin` can write to `/var/www/spacefinder`
+- [ ] `rsync` installed on both servers
 - [ ] `library-web-prod`: approvers, branch control (`refs/heads/main`), and
       pipeline permissions limited to named pipelines
 - [ ] `azure-pipelines.yml` on `main`, and the pipeline created
@@ -482,7 +489,7 @@ Notes:
 - [ ] A test merge to `main` approved and deployed, and checked at
       <https://spacefinder.leeds.ac.uk/>
 - [x] Agent on the dev server (`lib-sc-dev`), registered in
-      `library-web-dev`, running as `libadmin`
-- [ ] Dev agent tagged `spacefinder`; `library-web-dev` branch control
-      (`refs/heads/develop`); a deploy stage for `develop` (see
-      [The dev server](#the-dev-server))
+      `library-web-dev`, running as `libadmin`, tagged `spacefinder` and
+      `resources`
+- [ ] `library-web-dev` branch control (`refs/heads/develop`), and a deploy
+      stage for `develop` (see [The dev server](#the-dev-server))
