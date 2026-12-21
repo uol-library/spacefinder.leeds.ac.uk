@@ -15,15 +15,28 @@ Method B later, or use A on one server and B on another.
 
 Contents:
 
-1. [What gets built](#what-gets-built)
-2. [Setting up the web servers](#setting-up-the-web-servers-both-methods)
-3. [Method A: the server pulls the build branch](#method-a-the-server-pulls-the-build-branch)
-4. [Method B: an Azure DevOps pipeline deploys through an agent](#method-b-an-azure-devops-pipeline-deploys-through-an-agent)
-5. [Moving the daily data jobs to Azure DevOps](#moving-the-daily-data-jobs-to-azure-devops)
-6. [Choosing between the methods](#choosing-between-the-methods)
-7. [Checklists](#checklists)
+1. [Weekly update](#weekly-update)
+2. [What gets built](#what-gets-built)
+3. [Setting up the web servers](#setting-up-the-web-servers-both-methods)
+4. [Method A: the server pulls the build branch](#method-a-the-server-pulls-the-build-branch)
+5. [Method B: an Azure DevOps pipeline deploys through an agent](#method-b-an-azure-devops-pipeline-deploys-through-an-agent)
+6. [Moving the daily data jobs to Azure DevOps](#moving-the-daily-data-jobs-to-azure-devops)
+7. [Choosing between the methods](#choosing-between-the-methods)
+8. [Checklists](#checklists)
 
 ---
+
+## Weekly update
+
+Run `npm run weekly` on Monday mornings, on `main` with no uncommitted changes. It gets the data from its external sources (library and café opening hours, timetable links, scheduled changes from `_data/crontab.json`, OpenStreetMap, the buildings and the Sustainable Travel Map), commits it, builds and packages the site in `_builds/`, and pushes `main` (add `-- --no-push` not to). Then copy `_builds/spacefinder-build-latest.tar.gz` to `/tmp` on the server and run `/var/www/deployment/spacefinderDeploy.sh` there as root. `_scripts/weekly.sh` has the details, and keeps a log of each run in `_builds/`.
+
+It loads rvm and nvm itself, so it can also be run from cron, e.g. at 7am on Mondays (it needs access to the GitHub remote to push):
+
+```text
+0 7 * * 1  /path/to/spacefinder.leeds.ac.uk/_scripts/weekly.sh
+```
+
+Visitors' browsers keep the data until Monday at 06:00 (`cacheRefresh` in `_data/config.yml`) or until a new build is deployed, so the new data reaches them as soon as it is deployed.
 
 ## What gets built
 
@@ -114,8 +127,6 @@ DocumentRoot that isn't part of the build (a server-specific `.htaccess`
 include, a health check file, a `robots.txt` that differs on the dev
 server) must be excluded from both deploys with `--exclude`, or it will be
 deleted. It's simpler to keep such things in the virtual host instead.
-
-The build includes the repository's `CNAME` file. Apache ignores it.
 
 ---
 

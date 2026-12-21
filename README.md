@@ -1,10 +1,8 @@
-Spacefinder
-===========
+# Spacefinder
 
 This repository contains the University of Leeds wayfinding application **Spacefinder** which is a [jekyll site](https://jekyllrb.com/) using the [spacefinder jekyll theme](https://github.com/uol-library/spacefinder/) and with data about spaces on the University of Leeds campus.
 
-How to use the Spacefinder jekyll theme
----------------------------------------
+## How to use the Spacefinder jekyll theme
 
 This repository uses the `remote_theme` plugin to load the Spacefinder theme from a Github repository: https://github.com/uol-library/spacefinder/
 
@@ -45,16 +43,6 @@ Other files included in this repository cover things like:
   * Performing scheduled bulk updates on space data
   * Finding the next available ID for new spaces
 
-Weekly update
--------------
+## Deploying
 
-Run `npm run weekly` on Monday mornings, on `main` with no uncommitted changes. It gets the data from its external sources (library and café opening hours, timetable links, scheduled changes from `_data/crontab.json`, OpenStreetMap, the buildings and the Sustainable Travel Map), commits it, builds and packages the site in `_builds/`, and pushes `main` (add `-- --no-push` not to). Then copy `_builds/spacefinder-build-latest.tar.gz` to `/tmp` on the server and run `/var/www/deployment/spacefinderDeploy.sh` there as root. `_scripts/weekly.sh` has the details, and keeps a log of each run in `_builds/`.
-
-It loads rvm and nvm itself, so it can also be run from cron, e.g. at 7am on Mondays (it needs access to the GitHub remote to push):
-
-```text
-0 7 * * 1  /path/to/spacefinder.leeds.ac.uk/_scripts/weekly.sh
-```
-
-Visitors' browsers keep the data until Monday at 06:00 (`cacheRefresh` in `_data/config.yml`) or until a new build is deployed, so the new data reaches them as soon as it is deployed.
-
+The site is updated and deployed every Monday with `npm run weekly`: see [Weekly update](DEPLOYMENT.md#weekly-update) in [DEPLOYMENT.md](DEPLOYMENT.md).

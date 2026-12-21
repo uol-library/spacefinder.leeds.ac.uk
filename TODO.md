@@ -1,98 +1,5 @@
 # TODO
 
-Where things were left on 30 November 2026 (`develop` branch), for this site
-and for the theme, [uol-library/spacefinder](https://github.com/uol-library/spacefinder)
-(`../spacefinder`).
-
-This site's `develop` builds with the theme's `develop` as its theme
-(`_config_dev.yml`); `main` uses the theme's `main` (`_config.yml`). The
-data, its scripts and the daily jobs live here.
-
-**Deploying:** the site is built on this machine and copied to the Apache
-servers by hand. The servers can only be reached through the MFA gateway,
-and need `su` to write to the DocumentRoot, so nothing deploys
-automatically. `npm run package -- develop` (or `main`) builds the
-`build-dev` (or `build`) branch from the committed files and writes it to
-`_builds/spacefinder-build-dev-latest.tar.gz` (or `spacefinder-build-latest.tar.gz`),
-with the files at the top level. The pre-push hook does the same whenever
-`develop` or `main` is pushed. Then `scp` the tarball to the server, log in,
-and deploy it with the script there. [DEPLOYMENT.md](DEPLOYMENT.md) describes
-other approaches (the servers pulling, or an Azure DevOps pipeline), for if
-the permissions or the access change.
-
-## Release: Tuesday 1 December 2026
-
-The first release of the new version, with just the study spaces. The art
-trail and the campus map stay on the development server: `_config.yml`
-excludes their folders, and the theme leaves out a dataset whose folder
-isn't in the build. Both versions are served from the same site: the iframe
-version is the same URLs with `?embed` added (no top bar or footer).
-
-It launches at **spacefinder.library.leeds.ac.uk** (`url` in `_config.yml`),
-which already resolves to the Apache server, so the deployment can be
-checked there first. The old version stays at `spacefinder.leeds.ac.uk` on
-GitHub Pages until the DNS is switched (aim: end of Thursday 3 December).
-
-**The old version is frozen** (done 30 November), so merging and pushing
-`main` doesn't change it:
-
-- the theme's `legacy` branch is its old `main` (`50e5a63`);
-- this repo's `pages-legacy` branch is the old `main` with
-  `remote_theme: uol-library/spacefinder@legacy`;
-- Pages builds `spacefinder.leeds.ac.uk` from `pages-legacy`, `/`;
-- every GitHub Actions workflow here is disabled except Pages' own, so the
-  old version's opening hours no longer update.
-
-Steps:
-
-1. **Theme:** in `../spacefinder`, on `develop`, run `npm run test:routing`
-   (116 tests), then merge `develop` into `main` and push. This includes
-   Leaflet 2.0 alpha.
-2. **Check the production build** of this site with the released theme:
-   `npm run build`, then check `_site/assets/data` contains only `spaces`,
-   and try the site, a direct link (`/spaces/1915`), an old link
-   (`/#/space/1915`) and `?embed`.
-3. **Merge** this repo's `develop` into `main` and push. The workflows are
-   disabled, so nothing runs on GitHub: the build happens here (step 4).
-4. **Deploy to the Apache servers:** `npm run package -- main`, `scp`
-   `_builds/spacefinder-build-latest.tar.gz` to the production server and
-   deploy it with the script there. Check it at
-   <https://spacefinder.library.leeds.ac.uk/>. The same for `develop` and
-   the development server, which is currently unreachable.
-5. **Tell people embedding the site** to use
-   `https://spacefinder.library.leeds.ac.uk/?embed` (or any page's URL with
-   `?embed` added) in their iframes, with `allow="fullscreen geolocation"`.
-   The embedding page needs its own accessibility and privacy statements, as
-   the footer is hidden.
-
-## After the release
-
-- **Switch `spacefinder.leeds.ac.uk`** to the Apache server once the new
-  version is checked:
-  1. Ask for the DNS for `spacefinder.leeds.ac.uk` to point at the server.
-  2. Give it a virtual host that redirects everything to the library
-     subdomain, keeping the path, so old links (`/#/space/1915` and
-     `/spaces/1915`) still work. It needs its own TLS certificate (or the
-     name on the library subdomain's certificate), or HTTPS links fail
-     before the redirect:
-
-     ```apache
-     <VirtualHost *:443>
-         ServerName spacefinder.leeds.ac.uk
-         # SSLEngine, SSLCertificateFile etc.
-         Redirect permanent / https://spacefinder.library.leeds.ac.uk/
-     </VirtualHost>
-     ```
-
-     and the same on port 80.
-  3. Once the DNS has changed everywhere, remove the custom domain and turn
-     off Pages for this repository, then delete the `pages-legacy` branch
-     here and the `legacy` branch in the theme.
-- **Data updates need a deploy now.** Changes to the data (opening hours,
-  term dates, space details) only reach the live site when `main` is pushed,
-  packaged and copied to the server, so plan regular deploys, e.g. weekly,
-  and after each run of the data jobs.
-
 ## Moving to Azure DevOps
 
 No pipelines there, so everything that GitHub Actions does now has to run
@@ -123,9 +30,9 @@ working.
   - Check whether `main` has branch policies: if so, pushing `main`
     directly will be refused, so merge with a pull request and then run
     `npm run package -- main` by hand.
-  - Archive the GitHub repository, once its Pages site is turned off (see
-    [After the release](#after-the-release)). To keep GitHub Pages as an
-    option, push `main` to a GitHub repository that has Pages turned on.
+  - Archive the GitHub repository, once its Pages site is turned off. To
+    keep GitHub Pages as an option, push `main` to a GitHub repository that
+    has Pages turned on.
 
 ## This site
 
