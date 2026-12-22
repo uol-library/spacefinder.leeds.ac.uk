@@ -74,7 +74,7 @@ the last five builds, named `spacefinder-build-<date>-<commit>.tar.gz`.
   uncommitted changes are never deployed. The output is a static site: the
   server needs nothing but Apache, no Ruby or Node.
 - `.htaccess` sends a Content Security Policy (`csp:` in
-  `_data/config.yml`, report-only for now). After the build,
+  `_data/config.yml`, enforced). After the build,
   `_scripts/csp-hashes.js` puts the hashes of the inline scripts and styles
   into it; `build-branch.sh` stops if that fails. The server needs
   `mod_headers` for the header to be sent.

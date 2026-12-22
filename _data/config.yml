@@ -19,12 +19,12 @@ map:
 routing: "history"
 ##########################################################################
 # Content Security Policy (see the theme's Configuration guide), sent by
-# .htaccess. "report-only": browsers only report in their consoles what the
-# policy would block; change it to "enforce" once the reports are clear.
-# Any University page may show the app in an iframe.
+# .htaccess. "enforce": browsers block anything the policy doesn't allow.
+# "report-only" would only report it in their consoles, for trying out a
+# change to the policy. Any University page may show the app in an iframe.
 ##########################################################################
 csp:
-  mode: "report-only"
+  mode: "enforce"
   sources:
     frame-ancestors:
       - "https://*.leeds.ac.uk"
@@ -44,7 +44,7 @@ routeAliases:
 # and time (in the visitor's time zone). The opening times are updated on
 # Monday mornings.
 ##########################################################################
-cacheRefresh: "monday 06:00"
+cacheRefresh: "monday 09:00"
 ##########################################################################
 # Using the app offline
 #

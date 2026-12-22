@@ -57,24 +57,20 @@ working.
   which may not be the lounge's own hours.
 - **Seat counts:** Parkinson B.25 says 15 seats, but the IT page lists 33
   PCs; Woolhouse B.32 says 57 seats, and the IT page lists 90 PCs.
-- **Content Security Policy.** Set up on 22 December 2026, report-only:
-  the theme's `csp/policy.txt` and `csp/htaccess.txt` write it from `csp:`
-  in `_data/config.yml`, `.htaccess` includes it, and
+- **Content Security Policy.** Set up on 22 December 2026, and enforced
+  from the start: the theme's `csp/policy.txt` and `csp/htaccess.txt` write
+  it from `csp:` in `_data/config.yml`, `.htaccess` includes it, and
   `_scripts/csp-hashes.js` (run by `build-branch.sh`) puts in the hashes of
   the inline scripts and styles. Any `*.leeds.ac.uk` page may embed the app.
-  Tested in headless Chrome with no violations, on the live site's pages
+  Tested in headless Chrome with no violations, on the live site (report-only)
   and on a local dev build (all three datasets). Still to do:
-  1. Check `mod_headers` is enabled on both servers, or the header isn't
-     sent.
-  2. Merge the theme's `develop` into `main`, then deploy, and check the
-     response has a `Content-Security-Policy-Report-Only` header.
-  3. For a week or so, look for reported violations in browser consoles
-     (Firefox and Safari as well as Chrome; with and without accepting
-     analytics cookies; on a page that embeds the app).
-  4. Set `mode: "enforce"` in `_data/config.yml`, and deploy.
-  5. Optionally, a `report-to` endpoint to collect violations, instead of
+  1. Check `mod_headers` is enabled on the dev server (it is on production).
+  2. Look in Firefox and Safari consoles for blocked resources, with and
+     without accepting analytics cookies, and on the first page that embeds
+     the app.
+  3. Optionally, a `report-to` endpoint to collect violations, instead of
      relying on consoles.
-  6. Optionally, `"integrity"` hashes for the CDN modules in the import map
+  4. Optionally, `"integrity"` hashes for the CDN modules in the import map
      (Leaflet, markercluster, the locate control, a11y-dialog,
      CookieConsent), so a changed file on a CDN isn't run. The CSP only
      limits which hosts scripts come from.
