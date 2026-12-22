@@ -1,3 +1,10 @@
+---
+# Front matter, so that Jekyll adds the Content Security Policy (csp: in
+# _data/config.yml). After the build, _scripts/csp-hashes.js puts the hashes of
+# the inline scripts and styles into it.
+---
+{% include csp/htaccess.txt %}
+
 # Allow mod_dir to serve index.html when requesting the directory
 DirectoryIndex index.html
 

@@ -73,6 +73,11 @@ the last five builds, named `spacefinder-build-<date>-<commit>.tar.gz`.
   (`bundle exec jekyll build`, in a temporary copy of the commit), so
   uncommitted changes are never deployed. The output is a static site: the
   server needs nothing but Apache, no Ruby or Node.
+- `.htaccess` sends a Content Security Policy (`csp:` in
+  `_data/config.yml`, report-only for now). After the build,
+  `_scripts/csp-hashes.js` puts the hashes of the inline scripts and styles
+  into it; `build-branch.sh` stops if that fails. The server needs
+  `mod_headers` for the header to be sent.
 - The result is stored as the only commit on the `build` branch, called
   `Build <source commit>`, which stays in this clone. With `--package`, it
   is also written to the tarball, with the files at the top level, ready to
@@ -258,7 +263,16 @@ stages:
             env:
               JEKYLL_GITHUB_TOKEN: $(githubToken)   # optional, see below
 
-          - script: test -s _site/index.html && test -f _site/.htaccess
+          - task: NodeTool@0
+            inputs:
+              versionSpec: '24.x'
+
+          - script: node _scripts/csp-hashes.js _site
+            displayName: Add the inline hashes to the Content Security Policy
+
+          - script: |
+              test -s _site/index.html && test -f _site/.htaccess &&
+              ! grep -q "'inline-\(script\|style\)-hashes'" _site/.htaccess
             displayName: Check the build looks complete
 
           - publish: _site
@@ -290,6 +304,11 @@ stages:
 
 Notes on the pipeline:
 
+- **Content Security Policy:** `.htaccess` sets the policy from `csp:` in
+  `_data/config.yml`, but Jekyll can't hash, so `_scripts/csp-hashes.js`
+  puts the hashes of the inline scripts and styles into it after the build
+  (as `build-branch.sh` does). The check step fails the build if it didn't.
+  The `ruby` image has no Node, hence `NodeTool@0`.
 - **Container job:** the build runs inside the official `ruby:3.3` Docker
   image on the hosted agent. If containers aren't allowed in the
   organisation, drop the `container:` line and add a `UseRubyVersion@0` task

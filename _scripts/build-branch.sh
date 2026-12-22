@@ -145,6 +145,18 @@ if [ -f "$tmp/src/.htaccess" ] && [ ! -f "$tmp/site/.htaccess" ]; then
     echo "build-branch: the build has no .htaccess, so $target was not updated" >&2
     exit 1
 fi
+# Put the hashes of the inline scripts and styles into the Content Security
+# Policy in .htaccess (with the commit's own copy of the script, if it has one)
+if [ -f "$tmp/src/_scripts/csp-hashes.js" ] && [ -f "$tmp/site/.htaccess" ]; then
+    if ! node "$tmp/src/_scripts/csp-hashes.js" "$tmp/site"; then
+        echo "build-branch: the Content Security Policy hashes failed, so $target was not updated" >&2
+        exit 1
+    fi
+fi
+if [ -f "$tmp/site/.htaccess" ] && grep -q "'inline-\(script\|style\)-hashes'" "$tmp/site/.htaccess"; then
+    echo "build-branch: .htaccess still has 'inline-script-hashes' or 'inline-style-hashes', so $target was not updated" >&2
+    exit 1
+fi
 
 # Commit the built site with a temporary index, leaving the working copy alone
 export GIT_INDEX_FILE="$tmp/index"

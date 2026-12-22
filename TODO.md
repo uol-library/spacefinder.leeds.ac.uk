@@ -57,31 +57,27 @@ working.
   which may not be the lounge's own hours.
 - **Seat counts:** Parkinson B.25 says 15 seats, but the IT page lists 33
   PCs; Woolhouse B.32 says 57 seats, and the IT page lists 90 PCs.
-- **Content Security Policy** (after the release):
-  1. Theme: add `"integrity"` hashes for the CDN modules in the import map
-     (Leaflet, Leaflet.fullscreen, the locate control and a11y-dialog,
-     which have none), and move the inline `?embed` check in `head.html`
-     into a small external script.
-  2. Make `.htaccess` a Liquid template (front matter) that sets the
-     `Content-Security-Policy` header (`mod_headers`), with
-     `frame-ancestors 'self'` plus `embed: origins`, and other sources from
-     a `csp:` section in `_data/config.yml` (including report-only or
-     enforce). Sources: scripts and styles from `'self'`, unpkg.com and
-     cdn.jsdelivr.net (and googletagmanager.com if analytics is on); images
-     from `'self'`, `data:`, `*.tile.openstreetmap.org`,
-     server.arcgisonline.com and unpkg.com; fonts and data from `'self'`;
-     `object-src 'none'`, `base-uri 'self'`, `form-action 'self'`.
-  3. Liquid can't hash, and the github-pages gem turns off plugins, so have
-     `build-branch.sh` hash the remaining inline scripts (the import map,
-     the analytics snippet) and styles (`custom-head.html`) after the build
-     and write them into the built `.htaccess`. `style-src-attr
-     'unsafe-inline'` is probably needed for `style` attributes.
-  4. Use `Content-Security-Policy-Report-Only` on the dev site first, check
-     the console for violations, then enforce.
-
-  Integrity hashes on the site's own files are possible (added after the
-  build too) but add little, and only the import map's `"integrity"` covers
-  modules that `main.js` imports, in recent browsers only.
+- **Content Security Policy.** Set up on 22 December 2026, report-only:
+  the theme's `csp/policy.txt` and `csp/htaccess.txt` write it from `csp:`
+  in `_data/config.yml`, `.htaccess` includes it, and
+  `_scripts/csp-hashes.js` (run by `build-branch.sh`) puts in the hashes of
+  the inline scripts and styles. Any `*.leeds.ac.uk` page may embed the app.
+  Tested in headless Chrome with no violations, on the live site's pages
+  and on a local dev build (all three datasets). Still to do:
+  1. Check `mod_headers` is enabled on both servers, or the header isn't
+     sent.
+  2. Merge the theme's `develop` into `main`, then deploy, and check the
+     response has a `Content-Security-Policy-Report-Only` header.
+  3. For a week or so, look for reported violations in browser consoles
+     (Firefox and Safari as well as Chrome; with and without accepting
+     analytics cookies; on a page that embeds the app).
+  4. Set `mode: "enforce"` in `_data/config.yml`, and deploy.
+  5. Optionally, a `report-to` endpoint to collect violations, instead of
+     relying on consoles.
+  6. Optionally, `"integrity"` hashes for the CDN modules in the import map
+     (Leaflet, markercluster, the locate control, a11y-dialog,
+     CookieConsent), so a changed file on a CDN isn't run. The CSP only
+     limits which hosts scripts come from.
 - **Data fixes:** wrong campus map entries are matched to `relation/7686369`
   in `assets/data/campusmap/osm/campusmap-osm.json`. See
   `campusmap-osm-review.md`.

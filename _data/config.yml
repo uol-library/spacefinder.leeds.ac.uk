@@ -18,6 +18,17 @@ map:
 ##########################################################################
 routing: "history"
 ##########################################################################
+# Content Security Policy (see the theme's Configuration guide), sent by
+# .htaccess. "report-only": browsers only report in their consoles what the
+# policy would block; change it to "enforce" once the reports are clear.
+# Any University page may show the app in an iframe.
+##########################################################################
+csp:
+  mode: "report-only"
+  sources:
+    frame-ancestors:
+      - "https://*.leeds.ac.uk"
+##########################################################################
 # Route aliases
 #
 # Old first parts of routes, and what replaces them. The first version of
