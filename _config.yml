@@ -43,7 +43,6 @@ exclude:
   - README.md
   - TODO.md
   - DEPLOYMENT.md
-  - RELEASE.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
