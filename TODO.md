@@ -63,17 +63,15 @@ working.
   `_scripts/csp-hashes.js` (run by `build-branch.sh`) puts in the hashes of
   the inline scripts and styles. Any `*.leeds.ac.uk` page may embed the app.
   Tested in headless Chrome with no violations, on the live site (report-only)
-  and on a local dev build (all three datasets). Still to do:
+  and on a local dev build (all three datasets). `default-src` is `'none'`,
+  and the theme's import map has integrity hashes for the CDN modules. Still
+  to do:
   1. Check `mod_headers` is enabled on the dev server (it is on production).
   2. Look in Firefox and Safari consoles for blocked resources, with and
      without accepting analytics cookies, and on the first page that embeds
      the app.
   3. Optionally, a `report-to` endpoint to collect violations, instead of
      relying on consoles.
-  4. Optionally, `"integrity"` hashes for the CDN modules in the import map
-     (Leaflet, markercluster, the locate control, a11y-dialog,
-     CookieConsent), so a changed file on a CDN isn't run. The CSP only
-     limits which hosts scripts come from.
 - **Data fixes:** wrong campus map entries are matched to `relation/7686369`
   in `assets/data/campusmap/osm/campusmap-osm.json`. See
   `campusmap-osm-review.md`.
