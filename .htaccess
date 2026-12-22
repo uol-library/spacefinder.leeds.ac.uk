@@ -1,7 +1,8 @@
 ---
-# Front matter, so that Jekyll adds the Content Security Policy (csp: in
-# _data/config.yml). After the build, _scripts/csp-hashes.js puts the hashes of
-# the inline scripts and styles into it.
+# Front matter, so that Jekyll adds the security headers: Referrer-Policy,
+# Permissions-Policy and the Content Security Policy (csp: in _data/config.yml).
+# After the build, _scripts/csp-hashes.js puts the hashes of the inline scripts
+# and styles into the policy.
 ---
 {% include csp/htaccess.txt %}
 
