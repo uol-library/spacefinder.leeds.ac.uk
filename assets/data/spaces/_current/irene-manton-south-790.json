@@ -67,7 +67,7 @@
     },
     "slug": "irene-manton-south-790",
     "floor": "Level 7",
-    "restriction": "Access to the cluster is via an <a href=\"https://it.leeds.ac.uk/it?id=clusters\" target=\"_it\">entrance code available on the IT website</a>",
+    "restriction": "Access to the cluster is via an <a href=\"https://it.leeds.ac.uk/it?id=clusters\" target=\"it\">entrance code available on the IT website</a>",
     "published": true,
     "work": [
         "private",

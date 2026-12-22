@@ -34,7 +34,7 @@
     "building": "Fine Art Building",
     "floor": "Basement",
     "restricted": true,
-    "restriction": "Access to the cluster is via an <a href=\"https://it.leeds.ac.uk/it?id=clusters\" target=\"_it\">entrance code available on the IT website</a>",
+    "restriction": "Access to the cluster is via an <a href=\"https://it.leeds.ac.uk/it?id=clusters\" target=\"it\">entrance code available on the IT website</a>",
     "disabled_access": true,
     "twitter_screen_name": "",
     "facebook_url": "",
